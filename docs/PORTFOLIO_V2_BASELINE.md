@@ -57,3 +57,6 @@ The owner's uploaded PDF is stored under `assets/cv.pdf` and verified byte-for-b
 
 ## Owner-approved About portrait layout — 2026-12-14
 Owner approved the live preview at 10:51 UTC: unchanged JPEG, outer edge and intro-height alignment on desktop, 24px portrait-to-text gap, mirrored RTL and stacked narrow-screen layout. Preserve approved layout unless explicitly requested otherwise. Reference dev commit 9f32c18af0d75a140dfda4461a8acad4c6c6e7d7; preview commit 4ca4fded08a3c6e99859fc4700329a38c3e8fb4a. Layout approval is not a production switch approval.
+
+## Owner-approved project presentation standard — 2026-12-14
+All published portfolio projects use exactly five content axes: Project Objective, Problem Statement, Project Value, User Guide, and Operational Architecture. A live application link may accompany projects that have an approved public demo. Do not publish implementation languages, libraries, source code links, development tooling or other internal implementation details as project content. Operational architecture describes user-facing workflow only. Personal expertise remains separate. This rule supersedes earlier project presentation structures. The original product repository and approved About layout are unchanged.

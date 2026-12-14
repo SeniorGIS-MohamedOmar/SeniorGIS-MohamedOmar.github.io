@@ -23,8 +23,8 @@ export function localizedExpertise(item,i18n){
 
 export function localizedProject(item,i18n){
  if(i18n.locale==="en")return {...item,translationComplete:true};
- const tr=i18n.get("projects."+item.id),shared=new Set(["technologies","gallery"]);const sections=Object.fromEntries(Object.entries(item.sections).map(([k,v])=>[k,tr?.sections?.[k]??v]));
- return {...item,title:tr?.title??item.title,sections,translationComplete:!!tr?.title&&Object.keys(item.sections).every(k=>shared.has(k)||tr?.sections?.[k]!=null)};
+ const tr=i18n.get("projects."+item.id);const sections=Object.fromEntries(Object.entries(item.sections).map(([k,v])=>[k,tr?.sections?.[k]??v]));
+ return {...item,title:tr?.title??item.title,sections,translationComplete:!!tr?.title&&Object.keys(item.sections).every(k=>typeof tr?.sections?.[k]==="string"&&!!tr.sections[k].trim())};
 }
 
 export function validateLocales(catalog,data){

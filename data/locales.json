@@ -73,19 +73,11 @@
           "launchApplication": "Launch Live Application"
         },
         "sections": {
-          "overview": "Project Overview",
+          "objectives": "Project Objective",
           "problem": "Problem Statement",
-          "philosophy": "Project Philosophy",
-          "objectives": "Project Objectives",
-          "methodology": "Methodology",
-          "operationalStudy": "Operational Study",
-          "architecture": "System Architecture",
-          "technologies": "Technologies & Tools",
-          "results": "Results & Deliverables",
+          "value": "Project Value",
           "userGuide": "User Guide",
-          "capabilities": "Documented Capabilities",
-          "gallery": "Project Gallery",
-          "resources": "Project Resources"
+          "architecture": "Operational Architecture"
         },
         "meta": {
           "title": "Mohamed Omar | Professional Geospatial Portfolio",
@@ -165,19 +157,11 @@
           "launchApplication": "تجربة التطبيق مباشرةً"
         },
         "sections": {
-          "overview": "نبذة عن المشروع",
-          "problem": "المشكلة",
-          "philosophy": "فلسفة المشروع",
-          "objectives": "الأهداف",
-          "methodology": "المنهجية",
-          "operationalStudy": "الدراسة التشغيلية",
-          "architecture": "معمارية النظام",
-          "technologies": "التقنيات والأدوات",
-          "results": "النتائج والمخرجات",
-          "userGuide": "دليل الاستخدام",
-          "capabilities": "القدرات الموثقة",
-          "gallery": "معرض المشروع",
-          "resources": "موارد المشروع"
+          "objectives": "هدف المشروع",
+          "problem": "المشكلة التي يعالجها",
+          "value": "قيمة المشروع",
+          "userGuide": "دليل المستخدم",
+          "architecture": "المعمارية التشغيلية"
         },
         "meta": {
           "title": "محمد عمر | الملف المهني الجغرافي المكاني",
@@ -326,8 +310,11 @@
           "mqsio": {
             "title": "MQSIO — التوثيق الميداني الجغرافي المكاني",
             "sections": {
-              "overview": "تطبيق ويب تقدمي للتصوير الميداني وتسجيل الفيديو والتوثيق المرتبط بالموقع الجغرافي وإعداد تقارير المعاينة.",
-              "capabilities": "تشمل القدرات الموثقة إحداثيات WGS84 وUTM والوسائط المرتبطة بالموقع والتخزين المحلي أولًا والعمل دون اتصال والتصدير بصيغ CSV وZIP وExcel وWord. لا ندّعي هنا إجراء تحقق على أجهزة فعلية."
+              "objectives": "تبسيط التصوير الميداني المرتبط بالموقع وتوثيق الفيديو وإعداد تقارير المعاينة داخل تطبيق واحد.",
+              "problem": "قد تنفصل الوسائط الميدانية عن معلومات مواقعها، مما يصعّب تحديد سجلات المعاينة وإعداد تقارير متسقة.",
+              "value": "يربط الوسائط الميدانية بإحداثيات WGS84 وUTM ومعلومات الالتقاط، ويدعم التوثيق دون اتصال والتصدير المنظم بصيغ CSV وZIP وExcel وWord. لا ندّعي التحقق على أجهزة فعلية.",
+              "userGuide": "افتح التطبيق واسمح بالوصول إلى الكاميرا والموقع، ثم أدخل بيانات المشروع والمرحلة والأصل والتقط الصور أو الفيديو. راجع السجلات المحفوظة وصدّر التقرير أو حزمة الوسائط المطلوبة.",
+              "architecture": "بيانات المشروع والأصل ← التقاط الوسائط والموقع ← وسائط مرتبطة جغرافيًا وسجلات محلية ← مراجعة السجلات ← تصدير التقرير أو الوسائط. يدعم الالتقاط دون اتصال والتخزين المحلي سير العمل الميداني."
             }
           }
         },

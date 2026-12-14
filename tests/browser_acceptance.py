@@ -55,6 +55,7 @@ try:
             launch=page.locator("#project-mqsio .project-launch")
             expect(launch).to_have_count(1)
             expect(launch).to_have_text("تجربة التطبيق مباشرةً ↗")
+            check(f"{width}: ar five approved project sections", page.locator("#project-mqsio .project-objective h4").text_content() == "هدف المشروع" and page.locator("#project-mqsio > details > details > summary").all_text_contents() == ["المشكلة التي يعالجها","قيمة المشروع","دليل المستخدم","المعمارية التشغيلية"])
             check(f"{width}: ar live application link", launch.get_attribute("href") == "https://geocamera-chi.vercel.app/" and launch.get_attribute("target") == "_blank" and launch.get_attribute("download") is None and "noopener" in launch.get_attribute("rel"))
             check(f"{width}: same record counts in AR", page.locator("#career-metrics .metric-card").count() == 5 and page.locator(".expertise-card").count() == 8)
             if PROFILE.get("portrait") and width>850:
@@ -77,6 +78,7 @@ try:
             launch=page.locator("#project-mqsio .project-launch")
             expect(launch).to_have_count(1)
             expect(launch).to_have_text("Launch Live Application ↗")
+            check(f"{width}: en five approved project sections", page.locator("#project-mqsio .project-objective h4").text_content() == "Project Objective" and page.locator("#project-mqsio > details > details > summary").all_text_contents() == ["Problem Statement","Project Value","User Guide","Operational Architecture"])
             check(f"{width}: en live application link", launch.get_attribute("href") == "https://geocamera-chi.vercel.app/" and launch.get_attribute("target") == "_blank" and launch.get_attribute("download") is None and "noopener" in launch.get_attribute("rel"))
             check(f"{width}: project details and CTA", page.locator(".project-card > details[open]").count() == 1)
             if PROFILE.get("cv"):
