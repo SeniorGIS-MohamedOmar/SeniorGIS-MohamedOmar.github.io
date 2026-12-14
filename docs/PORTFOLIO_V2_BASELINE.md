@@ -54,3 +54,6 @@ GitHub Actions run 49247370848, commit `9593f4204fd7aef6e7c22d325f21a2b3e719ab49
 
 ## Approved asset integration — 2026-12-14
 The owner's uploaded PDF is stored under `assets/cv.pdf` and verified byte-for-byte by prior CV download tests. The owner uploaded `PHOTO.jpeg` (Git blob `c2c5cd9114cad79394ee95d42e27d12b6895f4bb`, 38390 bytes) rather than the WebP. Visual inspection of the retrieved JPEG confirmed that it depicts the same supplied portrait. Use the uploaded JPEG unchanged under `assets/portrait.jpeg`; no claim of byte identity with the original WebP. Validate the served JPEG against its Git blob SHA. This supersedes the earlier proposed WebP path. Both assets are explicitly approved for public preview; no production switch. Future QA screenshots are not uploaded as public downloadable artifacts.
+
+## Owner-approved About portrait layout — 2026-12-14
+Owner approved the live preview at 10:51 UTC: unchanged JPEG, outer edge and intro-height alignment on desktop, 24px portrait-to-text gap, mirrored RTL and stacked narrow-screen layout. Preserve approved layout unless explicitly requested otherwise. Reference dev commit 9f32c18af0d75a140dfda4461a8acad4c6c6e7d7; preview commit 4ca4fded08a3c6e99859fc4700329a38c3e8fb4a. Layout approval is not a production switch approval.
