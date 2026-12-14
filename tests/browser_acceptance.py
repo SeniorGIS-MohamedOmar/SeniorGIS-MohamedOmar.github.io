@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright, expect
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "data/portfolio.json").read_text(encoding="utf-8"))
 PROFILE = DATA["profile"]
-EXPECTED_ASSETS = {"cv": ("assets/cv.pdf", "7fb847d647e417df93758ff22ad47f400849f05f9b1bc45b20e497246cc7f94f"), "portrait": ("assets/portrait.webp", "6c95ef6292c7e5f194a752e07093a881afebf89d9b184e05b1cac30c1c6f8856")}
+EXPECTED_ASSETS = {"cv": ("assets/cv.pdf", "7fb847d647e417df93758ff22ad47f400849f05f9b1bc45b20e497246cc7f94f"), "portrait": ("assets/portrait.jpeg", "c2c5cd9114cad79394ee95d42e27d12b6895f4bb")}
 OUT = ROOT / "qa-output"
 OUT.mkdir(exist_ok=True)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
@@ -89,7 +89,7 @@ try:
                 expect(portrait).to_have_attribute("src", path)
                 check(f"{width}: portrait loaded", portrait.evaluate("(img)=>img.complete && img.naturalWidth > 0"))
                 response = page.request.get(URL + path)
-                check(f"{width}: portrait exact bytes", response.ok and hashlib.sha256(response.body()).hexdigest() == digest)
+                check(f"{width}: portrait exact bytes", response.ok and hashlib.sha1(b"blob " + str(len(response.body())).encode("ascii") + b"\0" + response.body()).hexdigest() == digest)
             else:
                 check(f"{width}: absent portrait hidden", page.locator(".portrait").count() == 0)
             check(f"{width}: empty section visibility", page.locator("#experience").is_visible() == any(x.get("publicApproved") is True for x in DATA["experience"]) and page.locator("#insights").is_visible() == any(x.get("publicApproved") is True and x.get("publicationStatus") == "published" for x in DATA["insights"]))
