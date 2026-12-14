@@ -523,7 +523,88 @@
       "title": "Methods & Innovations"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "id": "ecosystem-restoration",
+      "categoryId": "studies",
+      "start": "2026-12",
+      "end": "2026-12",
+      "title": "Ecosystem Restoration Monitoring — FERM & SEPAL",
+      "summary": "Independent applied case study exploring ecosystem restoration monitoring using a custom area of interest and Earth observation datasets.",
+      "details": "The study integrates a defined area of interest with FERM and Google Earth Engine, examines SDG 15.3.1 classifications, IUCN ecosystem typology and Dynamic World land cover, and configures a Sentinel-2 mosaic in SEPAL for January–September 2026. The preliminary land-condition classifications are dataset outputs, not independently validated restoration outcomes.",
+      "translations": {
+        "ar": {
+          "title": "رصد استعادة النظم البيئية — FERM وSEPAL",
+          "summary": "دراسة حالة تطبيقية مستقلة لاستكشاف رصد استعادة النظم البيئية باستخدام نطاق اهتمام محدد وبيانات مراقبة الأرض.",
+          "details": "تدمج الدراسة نطاق الاهتمام مع FERM وGoogle Earth Engine، وتستعرض تصنيفات مؤشر SDG 15.3.1 وأنماط النظم البيئية وفق IUCN والغطاء الأرضي باستخدام Dynamic World، وتُعد فسيفساء Sentinel-2 في SEPAL للفترة من يناير إلى سبتمبر 2026. تصنيفات حالة الأراضي الأولية مخرجات للبيانات وليست نتائج استعادة جرى التحقق منها بصورة مستقلة."
+        }
+      },
+      "publicApproved": true,
+      "publicationStatus": "published",
+      "preview": null,
+      "projectId": null
+    },
+    {
+      "id": "gis-asset-study",
+      "categoryId": "studies",
+      "start": "2026",
+      "end": "2026",
+      "title": "GIS-Based Asset Management — Technical Study",
+      "summary": "Technical study and spatial database work for integrated management of irrigation and infrastructure assets. Software development is ongoing.",
+      "details": "The work covers asset identification, spatial data architecture, data dictionaries and audit traceability, together with documented geometry and attribute validation for handed-over asset datasets. The associated software remains under development.",
+      "translations": {
+        "ar": {
+          "title": "إدارة الأصول باستخدام GIS — دراسة فنية",
+          "summary": "دراسة فنية وأعمال قواعد بيانات مكانية للإدارة المتكاملة لأصول الري والبنية التحتية. ولا يزال تطوير البرنامج جاريًا.",
+          "details": "تشمل الأعمال تعريف الأصول ومعمارية البيانات المكانية وقواميس البيانات وقابلية تتبع التدقيق، إلى جانب التحقق الموثق من الهندسات والخصائص لبيانات الأصول التي جرى تسليمها. البرنامج المرتبط بالدراسة لا يزال قيد التطوير."
+        }
+      },
+      "publicApproved": true,
+      "publicationStatus": "published",
+      "preview": null,
+      "projectId": null
+    },
+    {
+      "id": "vegetation-monitoring",
+      "categoryId": "analytics",
+      "start": "2026-01",
+      "end": "2026-09",
+      "title": "Multi-Temporal Vegetation & Ecosystem Monitoring",
+      "summary": "A repeatable nine-month Earth observation workflow for assessing vegetation condition and seasonal change.",
+      "details": "The analysis uses eight Sentinel-2 bands, NDVI and NDRE indices, reclassification and statistical analysis. A five-class vegetation classification supports quantitative monthly comparisons. Outputs include thematic maps, environmental datasets, statistical summaries and monitoring reports for decision support.",
+      "translations": {
+        "ar": {
+          "title": "الرصد الزمني للغطاء النباتي والنظم البيئية",
+          "summary": "منهجية قابلة للتكرار لمراقبة الأرض على مدى تسعة أشهر، لتقييم حالة الغطاء النباتي والتغيرات الموسمية.",
+          "details": "يستخدم التحليل ثمانية نطاقات طيفية من Sentinel-2 ومؤشري NDVI وNDRE وإعادة التصنيف والتحليل الإحصائي. ويدعم تصنيف الغطاء النباتي إلى خمس فئات المقارنات الكمية الشهرية. وتشمل المخرجات الخرائط الموضوعية والبيانات البيئية والملخصات الإحصائية وتقارير الرصد لدعم اتخاذ القرار."
+        }
+      },
+      "publicApproved": true,
+      "publicationStatus": "published",
+      "preview": null,
+      "projectId": null
+    },
+    {
+      "id": "geoai-workflows",
+      "categoryId": "methods",
+      "start": "2024",
+      "end": null,
+      "title": "GeoAI Earth Observation & Rapid Mapping — Applied Workflows",
+      "summary": "Applied workflows combining radar and optical Earth observation data with quality-controlled geospatial datasets.",
+      "details": "The workflows combine Sentinel-1 SAR and Sentinel-2 optical imagery for land use and land cover analysis, vegetation monitoring and change detection. They include AI-ready geospatial datasets with QA/QC for model training and evaluation, and integration of Web-GIS services with spatial databases for asset and land-related applications.",
+      "translations": {
+        "ar": {
+          "title": "مراقبة الأرض والخرائط السريعة بالذكاء الاصطناعي الجغرافي — منهجيات تطبيقية",
+          "summary": "منهجيات تطبيقية تجمع بيانات مراقبة الأرض الرادارية والبصرية مع بيانات جغرافية مكانية خاضعة لضبط الجودة.",
+          "details": "تجمع المنهجيات صور Sentinel-1 SAR وصور Sentinel-2 البصرية لتحليل استخدامات الأراضي والغطاء الأرضي ورصد الغطاء النباتي وكشف التغيرات. وتشمل إعداد بيانات مكانية مهيأة للذكاء الاصطناعي مع ضمان الجودة وضبطها للتدريب والتقييم، وتكامل خدمات Web-GIS مع قواعد البيانات المكانية لتطبيقات الأصول والأراضي."
+        }
+      },
+      "publicApproved": true,
+      "publicationStatus": "published",
+      "preview": null,
+      "projectId": null
+    }
+  ],
   "beneficiaryAggregates": [
     {
       "id": "historical-land-services",
