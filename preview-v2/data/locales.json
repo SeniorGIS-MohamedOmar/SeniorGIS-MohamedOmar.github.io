@@ -213,7 +213,12 @@
               "Land Use & Land Cover": "استخدامات الأراضي والغطاء الأرضي",
               "Vegetation Monitoring": "مراقبة الغطاء النباتي",
               "Ecosystem Monitoring": "مراقبة النظم البيئية",
-              "Environmental Analysis": "التحليل البيئي"
+              "Environmental Analysis": "التحليل البيئي",
+              "SAR–Optical Fusion": "دمج بيانات الرادار والصور البصرية",
+              "SDG 15.3.1": "مؤشر أهداف التنمية المستدامة SDG 15.3.1",
+              "IUCN Ecosystem Typology": "تصنيف النظم البيئية وفق IUCN",
+              "Dynamic World": "تصنيف الغطاء الأرضي باستخدام Dynamic World",
+              "CORINE Classification": "تصنيف الغطاء الأرضي وفق CORINE"
             }
           },
           "geomatics": {
@@ -268,7 +273,9 @@
               "BIM–GIS Integration": "تكامل BIM وGIS",
               "3D Spatial Technologies": "التقنيات المكانية ثلاثية الأبعاد",
               "Intelligent Data Processing": "المعالجة الذكية للبيانات",
-              "Digital Systems Integration": "تكامل الأنظمة الرقمية"
+              "Digital Systems Integration": "تكامل الأنظمة الرقمية",
+              "Rapid Mapping & Damage Assessment": "إنتاج الخرائط السريع وتقييم الأضرار",
+              "Geospatial Annotation": "وسم البيانات الجغرافية المكانية"
             }
           },
           "assets": {
