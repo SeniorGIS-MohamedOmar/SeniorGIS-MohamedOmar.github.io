@@ -69,7 +69,8 @@
           "empty": "No published content yet.",
           "conceptualPreview": "Conceptual visualization",
           "ownership": "MOHAMED OMAR — All Rights Reserved",
-          "historicalAggregate": "Historical aggregate reported by the portfolio owner"
+          "historicalAggregate": "Historical aggregate reported by the portfolio owner",
+          "launchApplication": "Launch Live Application"
         },
         "sections": {
           "overview": "Project Overview",
@@ -160,7 +161,8 @@
           "empty": "لا يوجد محتوى منشور حتى الآن.",
           "conceptualPreview": "تصور توضيحي",
           "ownership": "محمد عمر — جميع الحقوق محفوظة",
-          "historicalAggregate": "إجمالي تاريخي وفق إفادة صاحب الملف المهني"
+          "historicalAggregate": "إجمالي تاريخي وفق إفادة صاحب الملف المهني",
+          "launchApplication": "تجربة التطبيق مباشرةً"
         },
         "sections": {
           "overview": "نبذة عن المشروع",

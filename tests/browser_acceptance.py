@@ -52,6 +52,10 @@ try:
             expect(page.locator("html")).to_have_attribute("dir", "rtl")
             expect(page.locator("#hero-name")).to_have_text("محمد عمر")
             check(f"{width}: Arabic RTL no overflow", page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
+            launch=page.locator("#project-mqsio .project-launch")
+            expect(launch).to_have_count(1)
+            expect(launch).to_have_text("تجربة التطبيق مباشرةً ↗")
+            check(f"{width}: ar live application link", launch.get_attribute("href") == "https://geocamera-chi.vercel.app/" and launch.get_attribute("target") == "_blank" and launch.get_attribute("download") is None and "noopener" in launch.get_attribute("rel"))
             check(f"{width}: same record counts in AR", page.locator("#career-metrics .metric-card").count() == 5 and page.locator(".expertise-card").count() == 8)
             if PROFILE.get("portrait") and width>850:
                 ar_portrait=page.locator(".portrait")
@@ -70,6 +74,10 @@ try:
             expect(page).to_have_url(URL + "?lang=en#projects")
             page.locator(".project-card > details > summary").click()
             expect(page.locator(".project-card > details")).to_have_attribute("open", "")
+            launch=page.locator("#project-mqsio .project-launch")
+            expect(launch).to_have_count(1)
+            expect(launch).to_have_text("Launch Live Application ↗")
+            check(f"{width}: en live application link", launch.get_attribute("href") == "https://geocamera-chi.vercel.app/" and launch.get_attribute("target") == "_blank" and launch.get_attribute("download") is None and "noopener" in launch.get_attribute("rel"))
             check(f"{width}: project details and CTA", page.locator(".project-card > details[open]").count() == 1)
             if PROFILE.get("cv"):
                 path, digest = EXPECTED_ASSETS["cv"]
