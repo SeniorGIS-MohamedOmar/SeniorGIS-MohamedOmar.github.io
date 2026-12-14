@@ -1,11 +1,16 @@
 """Browser acceptance suite for the isolated Portfolio V2 development branch."""
 from pathlib import Path
+import json
+import hashlib
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from functools import partial
 from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA = json.loads((ROOT / "data/portfolio.json").read_text(encoding="utf-8"))
+PROFILE = DATA["profile"]
+EXPECTED_ASSETS = {"cv": ("assets/cv.pdf", "7fb847d647e417df93758ff22ad47f400849f05f9b1bc45b20e497246cc7f94f"), "portrait": ("assets/portrait.webp", "6c95ef6292c7e5f194a752e07093a881afebf89d9b184e05b1cac30c1c6f8856")}
 OUT = ROOT / "qa-output"
 OUT.mkdir(exist_ok=True)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
@@ -59,7 +64,35 @@ try:
             page.locator(".project-card > details > summary").click()
             expect(page.locator(".project-card > details")).to_have_attribute("open", "")
             check(f"{width}: project details and CTA", page.locator(".project-card > details[open]").count() == 1)
-            check(f"{width}: missing CV and empty sections hidden", page.locator("a[download]").count() == 0 and not page.locator("#experience").is_visible() and not page.locator("#insights").is_visible())
+            if PROFILE.get("cv"):
+                path, digest = EXPECTED_ASSETS["cv"]
+                check(f"{width}: approved CV path", PROFILE["cv"] == path)
+                links = page.locator(".cv-actions a")
+                expect(links).to_have_count(2)
+                expect(page.locator("a[download]")).to_have_count(1)
+                check(f"{width}: view and download same approved CV", all(link.get_attribute("href") == path for link in links.all()))
+                response = page.request.get(URL + path)
+                check(f"{width}: PDF served without byte changes", response.ok and hashlib.sha256(response.body()).hexdigest() == digest)
+                with page.expect_download() as download:
+                    page.locator("a[download]").click()
+                downloaded = download.value.path()
+                check(f"{width}: actual CV download exact bytes", hashlib.sha256(downloaded.read_bytes()).hexdigest() == digest)
+            else:
+                check(f"{width}: no CV download before linking", page.locator("a[download]").count() == 0)
+            if PROFILE.get("portrait"):
+                path, digest = EXPECTED_ASSETS["portrait"]
+                check(f"{width}: approved portrait path", PROFILE["portrait"] == path)
+                portrait = page.locator(".portrait")
+                portrait.scroll_into_view_if_needed()
+                page.wait_for_function("document.querySelector(\".portrait\").complete && document.querySelector(\".portrait\").naturalWidth > 0")
+                expect(portrait).to_be_visible()
+                expect(portrait).to_have_attribute("src", path)
+                check(f"{width}: portrait loaded", portrait.evaluate("(img)=>img.complete && img.naturalWidth > 0"))
+                response = page.request.get(URL + path)
+                check(f"{width}: portrait exact bytes", response.ok and hashlib.sha256(response.body()).hexdigest() == digest)
+            else:
+                check(f"{width}: absent portrait hidden", page.locator(".portrait").count() == 0)
+            check(f"{width}: empty section visibility", page.locator("#experience").is_visible() == any(x.get("publicApproved") is True for x in DATA["experience"]) and page.locator("#insights").is_visible() == any(x.get("publicApproved") is True and x.get("publicationStatus") == "published" for x in DATA["insights"]))
             check(f"{width}: no JS errors", not errors)
             context.close()
         context = browser.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="no-preference")
