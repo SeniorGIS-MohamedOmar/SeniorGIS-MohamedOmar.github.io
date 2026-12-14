@@ -46,8 +46,62 @@
     }
   ],
   "sectors": [],
-  "education": [],
-  "credentials": [],
+  "education": [
+    {
+      "id": "ba-geography-assiut",
+      "publicApproved": true,
+      "title": "Bachelor of Arts in Geography (Surveying & Cartography Division)",
+      "institution": "Assiut University",
+      "start": "2003-09",
+      "end": "2007-07",
+      "translations": {
+        "ar": {
+          "title": "ليسانس الآداب في الجغرافيا (شعبة المساحة والخرائط)",
+          "institution": "جامعة أسيوط"
+        }
+      }
+    }
+  ],
+  "credentials": [
+    {
+      "id": "sce-accreditation",
+      "publicApproved": true,
+      "title": "Accreditation Certificate",
+      "institution": "Saudi Council of Engineers",
+      "translations": {
+        "ar": {
+          "title": "شهادة الاعتماد المهني",
+          "institution": "الهيئة السعودية للمهندسين"
+        }
+      }
+    },
+    {
+      "id": "esa-survey-equipment",
+      "publicApproved": true,
+      "title": "Surveying Equipment Technical Training",
+      "institution": "Egyptian General Survey Authority",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "التدريب الفني على أجهزة المساحة",
+          "institution": "الهيئة المصرية العامة للمساحة"
+        }
+      }
+    },
+    {
+      "id": "esa-engineering-software",
+      "publicApproved": true,
+      "title": "Engineering Software Course",
+      "institution": "Egyptian General Survey Authority",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "دورة البرامج الهندسية",
+          "institution": "الهيئة المصرية العامة للمساحة"
+        }
+      }
+    }
+  ],
   "experience": [
     {
       "id": "gulf-skylines",
