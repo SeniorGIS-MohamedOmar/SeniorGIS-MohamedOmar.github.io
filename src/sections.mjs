@@ -1,3 +1,4 @@
+import {careerIntro} from "./metrics.mjs";
 import {localizedExpertise,localizedProject} from "./i18n.mjs";
 const sectionOrder=["problem","philosophy","objectives","methodology","operationalStudy","architecture","technologies","capabilities","results","userGuide","gallery","resources"];
 const icons={gis:"▱",automation:"↻","remote-sensing":"⌖",geomatics:"◇",data:"▤",geoai:"✳",assets:"⌘",leadership:"◎"};
@@ -33,7 +34,7 @@ export function renderPortfolioSections(data,i,doc=document){
  const about=reset("about"),layout=el("div",null,"about-layout"),copy=el("div",null,"about-copy");
  const portrait=localAsset(data.profile.portrait,"image");
  if(portrait){const image=el("img",null,"portrait");image.src=portrait;image.alt=i.get("hero.name");image.loading="lazy";image.draggable=false;layout.append(image)}
- for(const p of i.get("about.intro"))copy.append(el("p",p));layout.append(copy);about.append(layout);
+ for(const p of i.get("about.intro"))copy.append(el("p",careerIntro(p,data,i.locale)));layout.append(copy);about.append(layout);
  const facts=block(label("personalInformation")),dl=el("dl",null,"personal-facts");
  const languages=data.profile.languages.map(x=>{try{return new Intl.DisplayNames([i.locale],{type:"language"}).of(x)}catch{return x}}).join(" · ");
  for(const [k,v] of [["fullName",i.get("hero.name")],["birthYear",data.profile.birthYear],["nationality",country(data.profile.nationality)],["residence",country(data.profile.residenceCountry)],["languages",languages]]){if(v==null||v==="")continue;const row=el("div");row.append(el("dt",label(k)),el("dd",String(v)));dl.append(row)}
