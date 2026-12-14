@@ -10,7 +10,7 @@ function getStorage(){try{return window.localStorage}catch{return undefined}}
 function applyText(i){for(const x of qa("[data-i18n]"))x.textContent=i.t(x.dataset.i18n);q("nav").setAttribute("aria-label",i.t("labels.menu"));q(".nav-toggle").setAttribute("aria-label",i.t("labels.menu"));q(".language-switch").setAttribute("aria-label",i.t("labels.language"));for(const btn of qa("[data-locale]"))btn.setAttribute("aria-pressed",String(btn.dataset.locale===i.locale));}
 function motion(i){
  const img=q("#hero-mesh"),btn=q("#motion-toggle"),media=window.matchMedia("(prefers-reduced-motion: reduce)");let paused=media.matches;
- const paint=()=>{img.src=paused?"assets/hero-mesh-static.svg":"assets/hero-mesh.svg";btn.setAttribute("aria-pressed",String(paused));btn.textContent=i.locale==="ar"?(paused?"تشغيل الحركة":"إيقاف الحركة"):(paused?"Play animation":"Pause animation")};
+ const paint=()=>{const src=paused?"assets/hero-mesh-static.svg":"assets/hero-mesh.svg";if(img.getAttribute("src")!==src)img.src=src;btn.setAttribute("aria-pressed",String(paused));btn.textContent=i.locale==="ar"?(paused?"تشغيل الحركة":"إيقاف الحركة"):(paused?"Play animation":"Pause animation")};
  btn.addEventListener("click",()=>{paused=!paused;paint()});media.addEventListener?.("change",e=>{paused=e.matches;paint()});i.subscribe(()=>{btn.textContent=i.locale==="ar"?(paused?"تشغيل الحركة":"إيقاف الحركة"):(paused?"Play animation":"Pause animation")});paint();
 }
 function nav(){
