@@ -20,10 +20,3 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Browser acceptance
         run: python tests/browser_acceptance.py
-      - name: Save screenshots
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: portfolio-v2-browser-qa
-          path: qa-output/
-          retention-days: 7
