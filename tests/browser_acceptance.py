@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import hashlib
+import os
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from functools import partial
@@ -24,7 +25,10 @@ def check(name, predicate):
 
 try:
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        engine = os.environ.get("PORTFOLIO_BROWSER", "chromium")
+        assert engine in ("chromium", "firefox", "webkit"), engine
+        print("Browser engine:", engine, flush=True)
+        browser = getattr(p, engine).launch(headless=True)
         for width, height in [(1440, 900), (1024, 768), (851, 800), (768, 1024), (390, 844), (320, 720)]:
             context = browser.new_context(viewport={"width": width, "height": height}, reduced_motion="reduce")
             page = context.new_page()
