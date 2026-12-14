@@ -88,7 +88,7 @@ try:
                 expect(portrait).to_be_visible()
                 expect(portrait).to_have_attribute("src", path)
                 check(f"{width}: portrait loaded", portrait.evaluate("(img)=>img.complete && img.naturalWidth > 0"))
-                check(f"{width}: portrait top headroom", portrait.evaluate("(img)=>{const s=getComputedStyle(img);const pad=parseFloat(s.paddingTop);return pad>=17.9 && pad<=28.9 && s.objectFit==='contain'}"))
+                check(f"{width}: portrait top headroom", portrait.evaluate("(img)=>{const s=getComputedStyle(img);const pad=parseFloat(s.paddingTop);return pad>=15.2 && pad<=24.58 && s.objectFit==='contain'}"))
                 check(f"{width}: portrait compact width", portrait.evaluate("(img)=>{const expected=innerWidth<=560?96:Math.max(76.8,Math.min(innerWidth*0.128,147.2));return Math.abs(img.getBoundingClientRect().width-expected)<=1}"))
                 check(f"{width}: portrait original aspect ratio without crop", portrait.evaluate("(img)=>{const s=getComputedStyle(img);const h=img.clientHeight-parseFloat(s.paddingTop)-parseFloat(s.paddingBottom);const w=img.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight);return Math.abs(h-w*img.naturalHeight/img.naturalWidth)<=2}"))
                 response = page.request.get(URL + path)
