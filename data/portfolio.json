@@ -20,7 +20,7 @@
     "birthYear": null,
     "nationality": null,
     "portrait": null,
-    "cv": null
+    "cv": "assets/cv.pdf"
   },
   "coreSpecializations": [
     "gis",
