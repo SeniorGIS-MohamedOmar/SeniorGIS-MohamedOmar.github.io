@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "release": {
+    "version": "2.0.0-dev",
+    "publishedAt": null
+  },
+  "profile": {
+    "displayName": "MOHAMED OMAR",
+    "careerStartYear": 2008,
+    "countryCodes": [
+      "SA",
+      "AE",
+      "TZ"
+    ],
+    "residenceCountry": "SA",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "birthYear": null,
+    "nationality": null,
+    "portrait": null,
+    "cv": null
+  },
+  "coreSpecializations": [
+    "gis",
+    "automation",
+    "remote-sensing",
+    "geomatics"
+  ],
+  "countries": [
+    {
+      "code": "SA",
+      "en": "Saudi Arabia",
+      "ar": "المملكة العربية السعودية"
+    },
+    {
+      "code": "AE",
+      "en": "United Arab Emirates",
+      "ar": "الإمارات العربية المتحدة"
+    },
+    {
+      "code": "TZ",
+      "en": "Tanzania",
+      "ar": "تنزانيا"
+    }
+  ],
+  "sectors": [],
+  "education": [],
+  "credentials": [],
+  "experience": [],
+  "expertise": [
+    {
+      "id": "gis",
+      "title": "GIS & Spatial Analysis",
+      "summary": "Spatial analysis, geographic modeling, digital mapping and spatial decision support.",
+      "skills": [
+        "Advanced GIS",
+        "Spatial Analysis",
+        "Spatial Modeling",
+        "Cartography",
+        "Network Analysis",
+        "Web GIS",
+        "Raster & Vector Analysis"
+      ],
+      "tools": [
+        "ArcGIS Pro",
+        "QGIS",
+        "ArcGIS Online",
+        "Global Mapper",
+        "Google Earth Pro",
+        "Surfer"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "Geospatial Automation",
+      "summary": "Developing automated geospatial workflows, intelligent processing tools, custom applications and integrated digital solutions.",
+      "skills": [
+        "GIS Programming",
+        "Workflow Automation",
+        "Application Development",
+        "QGIS Plugin Development",
+        "API Integration",
+        "Geospatial ETL",
+        "Automated QA/QC",
+        "Data Processing",
+        "System Integration"
+      ],
+      "tools": [
+        "Python",
+        "PyQGIS",
+        "ArcPy",
+        "GeoPandas",
+        "Pandas",
+        "GDAL / OGR",
+        "SQL",
+        "Matplotlib",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "id": "remote-sensing",
+      "title": "Remote Sensing",
+      "summary": "Satellite imagery processing, Earth observation and environmental monitoring for spatial analysis and evidence-based decision-making.",
+      "skills": [
+        "Earth Observation",
+        "Multispectral Analysis",
+        "Satellite Imagery Processing",
+        "Spectral Analysis",
+        "SAR",
+        "NDVI & NDRE",
+        "Change Detection",
+        "Time-Series Analysis",
+        "Land Use & Land Cover",
+        "Vegetation Monitoring",
+        "Ecosystem Monitoring",
+        "Environmental Analysis"
+      ],
+      "tools": [
+        "Google Earth Engine",
+        "ESA SNAP",
+        "Copernicus",
+        "Sentinel-1",
+        "Sentinel-2",
+        "Landsat",
+        "FERM",
+        "SEPAL / Open Foris",
+        "ArcGIS Pro",
+        "QGIS"
+      ]
+    },
+    {
+      "id": "geomatics",
+      "title": "Geomatics",
+      "summary": "Precision surveying, geodetic positioning, UAV mapping, photogrammetry and 3D spatial data acquisition.",
+      "skills": [
+        "Geodetic Surveying",
+        "Topographic Surveying",
+        "Cadastral Surveying",
+        "Engineering Surveying",
+        "GNSS / GPS",
+        "RTK / PPK",
+        "UAV Mapping",
+        "Photogrammetry",
+        "Point Cloud Processing",
+        "3D Reconstruction",
+        "Coordinate Transformation",
+        "Geodetic Control Networks",
+        "Spatial Accuracy Assessment",
+        "DSM / DTM",
+        "Orthomosaic Generation"
+      ],
+      "tools": [
+        "AutoCAD",
+        "Civil 3D",
+        "Pix4D",
+        "Agisoft Metashape",
+        "CloudCompare",
+        "Total Station",
+        "GNSS Receivers",
+        "Digital Level",
+        "UAV / Drones"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Spatial Data Management",
+      "summary": "Designing, managing and integrating spatial databases with a focus on data quality, governance, integrity and interoperability.",
+      "skills": [
+        "Spatial Database Design",
+        "Geospatial Data Architecture",
+        "Data Modeling",
+        "Data Governance",
+        "Data Dictionaries",
+        "Data Integration",
+        "QA/QC",
+        "Topology Validation",
+        "Metadata Management",
+        "Data Standardization",
+        "Data Integrity",
+        "Audit & Traceability",
+        "Data Interoperability"
+      ],
+      "tools": [
+        "PostgreSQL",
+        "PostGIS",
+        "SQL",
+        "Spatial SQL",
+        "GeoPackage",
+        "Esri Geodatabase",
+        "ArcGIS Pro",
+        "QGIS",
+        "GDAL / OGR"
+      ]
+    },
+    {
+      "id": "geoai",
+      "title": "GeoAI & Digital Technologies",
+      "summary": "Integrating artificial intelligence and advanced digital technologies into geospatial analysis, data processing and intelligent spatial solutions.",
+      "skills": [
+        "Artificial Intelligence (AI)",
+        "Geospatial AI (GeoAI)",
+        "AI-Assisted Spatial Analysis",
+        "AI-Ready Geospatial Datasets",
+        "Digital Twin Technologies",
+        "BIM–GIS Integration",
+        "3D Spatial Technologies",
+        "Intelligent Data Processing",
+        "Digital Systems Integration"
+      ],
+      "tools": [
+        "Python",
+        "AI APIs",
+        "ArcGIS Pro",
+        "QGIS",
+        "Google Earth Engine",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "id": "assets",
+      "title": "Asset Management",
+      "summary": "GIS-based asset management, infrastructure mapping, network analysis and operational monitoring.",
+      "skills": [
+        "GIS-Based Asset Management",
+        "Asset Inventory",
+        "Asset Identification",
+        "Asset Data Modeling",
+        "Infrastructure Mapping",
+        "Utility Network Mapping",
+        "Irrigation Network Analysis",
+        "Asset Lifecycle Management",
+        "Maintenance Planning",
+        "Operational Monitoring",
+        "Asset Data Integration",
+        "Technical Documentation"
+      ],
+      "tools": [
+        "ArcGIS Pro",
+        "QGIS",
+        "PostgreSQL",
+        "PostGIS",
+        "ArcGIS Field Maps",
+        "Survey123",
+        "ArcGIS Dashboards",
+        "Python"
+      ]
+    },
+    {
+      "id": "leadership",
+      "title": "Project Leadership",
+      "summary": "Leading multidisciplinary geospatial projects, coordinating technical teams and supporting strategic planning and operational excellence.",
+      "skills": [
+        "Project Management",
+        "Technical Leadership",
+        "Strategic Planning",
+        "Team Management",
+        "Project Coordination",
+        "Operational Management",
+        "Stakeholder Coordination",
+        "Quality Management",
+        "International Collaboration",
+        "Technical Reporting",
+        "Knowledge Transfer",
+        "Decision Support"
+      ],
+      "tools": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "mqsio",
+      "publicationStatus": "published",
+      "publicApproved": true,
+      "title": "MQSIO — Geospatial Field Documentation",
+      "specializationIds": [
+        "gis",
+        "automation"
+      ],
+      "countryCodes": [],
+      "sectorIds": [],
+      "executionStart": null,
+      "executionEnd": null,
+      "publishedAt": null,
+      "modifiedAt": null,
+      "digitizedAt": null,
+      "preview": null,
+      "sections": {
+        "overview": "A progressive web application for georeferenced field photography, video and inspection reporting.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "GPS",
+          "PWA",
+          "IndexedDB"
+        ],
+        "capabilities": "Documented capabilities include WGS84 and UTM coordinates, location-stamped media, local-first storage, offline operation, and CSV, ZIP, Excel and Word exports. Physical-device validation is not claimed here."
+      }
+    }
+  ],
+  "insightCategories": [
+    {
+      "id": "studies",
+      "title": "Technical Studies"
+    },
+    {
+      "id": "analytics",
+      "title": "Spatial Analytics"
+    },
+    {
+      "id": "reports",
+      "title": "Technical Reports"
+    },
+    {
+      "id": "methods",
+      "title": "Methods & Innovations"
+    }
+  ],
+  "insights": [],
+  "beneficiaryAggregates": [
+    {
+      "id": "historical-land-services",
+      "kind": "beneficiaries",
+      "lowerBound": 2000,
+      "qualifier": "plus",
+      "evidence": "owner-attested historical aggregate",
+      "publicApproved": true,
+      "coverageId": "historical-land-services",
+      "countingMode": "exclusive-aggregate"
+    }
+  ],
+  "contact": {
+    "email": null,
+    "phone": null,
+    "linkedin": "https://www.linkedin.com/in/seniorgis-mohamedomar/",
+    "github": "https://github.com/SeniorGIS-MohamedOmar",
+    "website": "https://bold-resonance-randharbi.roode7n.workers.dev/"
+  },
+  "policy": {
+    "onlyDownload": "cv",
+    "publicOriginalsAllowed": false,
+    "publicClientIdentifiersAllowed": false
+  }
+}
