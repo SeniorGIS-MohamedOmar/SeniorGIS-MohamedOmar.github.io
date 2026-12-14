@@ -53,6 +53,11 @@ try:
             expect(page.locator("#hero-name")).to_have_text("محمد عمر")
             check(f"{width}: Arabic RTL no overflow", page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
             check(f"{width}: same record counts in AR", page.locator("#career-metrics .metric-card").count() == 5 and page.locator(".expertise-card").count() == 8)
+            if PROFILE.get("portrait") and width>850:
+                ar_portrait=page.locator(".portrait")
+                ar_portrait.scroll_into_view_if_needed()
+                page.wait_for_function("document.querySelector('.portrait').complete && document.querySelector('.portrait').naturalWidth > 0")
+                check(f"{width}: Arabic portrait aligns with first and last text lines", ar_portrait.evaluate("(img)=>{const a=img.getBoundingClientRect(),c=img.closest('.about-layout').querySelector('.about-copy').getBoundingClientRect(),f=img.parentElement.getBoundingClientRect();return Math.abs(a.top-c.top)<=1 && Math.abs(a.bottom-c.bottom)<=1 && a.left>=f.left-1 && a.right<=f.right+1}"))
             if width in (1440, 390):
                 page.screenshot(path=str(OUT / f"ar-{width}.png"), full_page=True, animations="disabled")
             page.goto(URL, wait_until="networkidle")
@@ -89,7 +94,7 @@ try:
                 expect(portrait).to_have_attribute("src", path)
                 check(f"{width}: portrait loaded", portrait.evaluate("(img)=>img.complete && img.naturalWidth > 0"))
                 check(f"{width}: portrait top headroom", portrait.evaluate("(img)=>{const s=getComputedStyle(img);const pad=parseFloat(s.paddingTop);return pad>=9.53 && pad<=15.53 && s.objectFit==='contain'}"))
-                check(f"{width}: portrait compact width", portrait.evaluate("(img)=>{const base=innerWidth<=560?96:Math.max(76.8,Math.min(innerWidth*0.128,147.2));const expected=base*0.9+0.2;return Math.abs(img.getBoundingClientRect().width-expected)<=1}"))
+                check(f"{width}: portrait aligned to intro text or stacked on small screens", portrait.evaluate("(img)=>{const a=img.getBoundingClientRect(),copy=img.closest('.about-layout').querySelector('.about-copy'),c=copy.getBoundingClientRect(),frame=img.parentElement.getBoundingClientRect();if(innerWidth<=850)return a.bottom<=c.top+1;return Math.abs(a.top-c.top)<=1 && Math.abs(a.bottom-c.bottom)<=1 && a.left>=frame.left-1 && a.right<=frame.right+1}"))
                 check(f"{width}: portrait fills frame width without side gaps or crop", portrait.evaluate("(img)=>{const s=getComputedStyle(img);const h=img.clientHeight-parseFloat(s.paddingTop)-parseFloat(s.paddingBottom);const w=img.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight);return s.objectFit==='contain' && Math.abs(h-w*img.naturalHeight/img.naturalWidth)<=2}"))
                 response = page.request.get(URL + path)
                 check(f"{width}: portrait exact bytes", response.ok and hashlib.sha1(b"blob " + str(len(response.body())).encode("ascii") + b"\0" + response.body()).hexdigest() == digest)
