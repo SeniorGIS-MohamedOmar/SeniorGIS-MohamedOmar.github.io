@@ -27,3 +27,11 @@ jobs:
         env:
           PORTFOLIO_BROWSER: ${{ matrix.engine }}
         run: python tests/browser_acceptance.py
+
+  public-links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Public endpoint reachability (informational)
+        run: python3 tests/public_link_audit.py

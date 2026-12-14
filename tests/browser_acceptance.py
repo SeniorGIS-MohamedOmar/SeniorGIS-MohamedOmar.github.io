@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import hashlib
 import os
+import xml.etree.ElementTree as ET
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from functools import partial
@@ -23,7 +24,25 @@ def check(name, predicate):
     passed.append(name)
     print("PASS:", name, flush=True)
 
+def check_mesh_ready(page):
+    mesh = page.locator("#hero-mesh")
+    # Different engines may expose different intrinsic dimensions for SVG images.
+    # Verify the file dimensions separately, and the actual decoded image and ratio in the browser.
+    try:
+        page.wait_for_function("()=>{const i=document.querySelector('#hero-mesh');return i.complete && i.naturalWidth>0 && i.naturalHeight>0}")
+    except Exception:
+        print("Mesh readiness diagnostic:", mesh.evaluate("(i)=>({complete:i.complete,src:i.currentSrc,naturalWidth:i.naturalWidth,naturalHeight:i.naturalHeight,width:i.clientWidth,height:i.clientHeight})"), flush=True)
+        raise
+    state = mesh.evaluate("""async i => { await i.decode(); const r=i.getBoundingClientRect();return {w:i.naturalWidth,h:i.naturalHeight,renderedWidth:r.width,renderedHeight:r.height,src:i.currentSrc}; }""")
+    print("Mesh readiness:", state, flush=True)
+    assert state["w"]>0 and state["h"]>0 and state["renderedWidth"]>0 and state["renderedHeight"]>0, state
+    assert abs(state["w"]/state["h"] - 640/465) <= 0.02, state
+    assert abs(state["renderedWidth"]/state["renderedHeight"] - 640/465) <= 0.02, state
+
 try:
+    for filename in ("hero-mesh.svg","hero-mesh-static.svg"):
+        svg=ET.parse(ROOT / "assets" / filename).getroot()
+        assert svg.attrib.get("width")=="640" and svg.attrib.get("height")=="465" and svg.attrib.get("viewBox")=="0 0 640 465", filename
     with sync_playwright() as p:
         engine = os.environ.get("PORTFOLIO_BROWSER", "chromium")
         assert engine in ("chromium", "firefox", "webkit"), engine
@@ -53,7 +72,7 @@ try:
             check(f"{width}: EN rendered", page.locator("html").get_attribute("lang") == "en")
             check(f"{width}: no horizontal overflow", page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
             check(f"{width}: static mesh in reduced motion", page.locator("#hero-mesh").get_attribute("src").endswith("-static.svg"))
-            page.wait_for_function("()=>{const img=document.querySelector(\"#hero-mesh\");return img.complete && img.naturalWidth===640 && img.naturalHeight===465}")
+            check_mesh_ready(page)
             check(f"{width}: image loaded", page.locator("#hero-mesh").evaluate("(img)=>img.complete && img.naturalWidth > 0"))
             if width <= 850:
                 page.locator(".nav-toggle").click()
@@ -153,13 +172,13 @@ try:
         page.goto(URL, wait_until="networkidle")
         expect(page.locator("#career-metrics .metric-card")).to_have_count(5)
         expect(page.locator("#hero-mesh")).to_have_attribute("src", "assets/hero-mesh.svg")
-        page.wait_for_function("()=>{const img=document.querySelector(\"#hero-mesh\");return img.complete && img.naturalWidth===640 && img.naturalHeight===465}")
+        check_mesh_ready(page)
         page.locator("#motion-toggle").click()
         expect(page.locator("#hero-mesh")).to_have_attribute("src", "assets/hero-mesh-static.svg")
-        page.wait_for_function("()=>{const img=document.querySelector(\"#hero-mesh\");return img.complete && img.naturalWidth===640 && img.naturalHeight===465}")
+        check_mesh_ready(page)
         page.locator("#motion-toggle").click()
         expect(page.locator("#hero-mesh")).to_have_attribute("src", "assets/hero-mesh.svg")
-        page.wait_for_function("()=>{const img=document.querySelector(\"#hero-mesh\");return img.complete && img.naturalWidth===640 && img.naturalHeight===465}")
+        check_mesh_ready(page)
         check("Animation pause/resume", True)
         page.emulate_media(media="print")
         check("Print stylesheet hides portfolio content", not page.locator("#home").is_visible() and not page.locator("#projects").is_visible())
