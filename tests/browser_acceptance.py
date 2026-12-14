@@ -36,6 +36,9 @@ try:
             expect(page.locator("#career-metrics .metric-card")).to_have_count(5)
             expect(page.locator("#expertise-content .expertise-card")).to_have_count(8)
             expect(page.locator("#projects-content .project-card")).to_have_count(1)
+            check(f"{width}: en seven experience records in career order", page.locator("#experience .timeline-item").evaluate_all("(items)=>items.map(x=>x.dataset.experienceId)") == ["gulf-skylines","4ei","tangis","moeed-shaker","saudi-turkish","wahaq","al-fahad"])
+            check(f"{width}: en experience role and employer", page.locator("#experience .timeline-item h3").first.text_content() == "GIS, Surveying & UAV Manager" and page.locator("#experience .timeline-item .card > p").first.text_content() == "Gulf Skylines for Contracting Company")
+            check(f"{width}: en experience details and metrics", page.locator("#experience .timeline-item details").count() == 7 and page.locator("#experience .metric-card").count() == 3)
             check(f"{width}: EN rendered", page.locator("html").get_attribute("lang") == "en")
             check(f"{width}: no horizontal overflow", page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
             check(f"{width}: static mesh in reduced motion", page.locator("#hero-mesh").get_attribute("src").endswith("-static.svg"))
@@ -51,6 +54,9 @@ try:
             page.locator('[data-locale="ar"]').click()
             expect(page.locator("html")).to_have_attribute("dir", "rtl")
             expect(page.locator("#hero-name")).to_have_text("محمد عمر")
+            check(f"{width}: ar seven experience records in career order", page.locator("#experience .timeline-item").evaluate_all("(items)=>items.map(x=>x.dataset.experienceId)") == ["gulf-skylines","4ei","tangis","moeed-shaker","saudi-turkish","wahaq","al-fahad"])
+            check(f"{width}: ar experience role and employer", page.locator("#experience .timeline-item h3").first.text_content() == "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار" and page.locator("#experience .timeline-item .card > p").first.text_content() == "Gulf Skylines for Contracting Company")
+            check(f"{width}: ar experience details and metrics", page.locator("#experience .timeline-item details").count() == 7 and page.locator("#experience .metric-card").count() == 3)
             check(f"{width}: Arabic RTL no overflow", page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
             launch=page.locator("#project-mqsio .project-launch")
             expect(launch).to_have_count(1)
@@ -82,6 +88,8 @@ try:
             check(f"{width}: en five approved project sections", page.locator("#project-mqsio .project-objective h4").text_content() == "Project Objective" and page.locator("#project-mqsio > details > details > summary").all_text_contents() == ["Problem Statement","Project Value","User Guide","Operational Architecture"])
             check(f"{width}: en updated MQSIO operational description", "MQSIO is already used in active project fieldwork." in page.locator("#project-mqsio").text_content() and all(os_name in page.locator("#project-mqsio .project-objective").text_content() for os_name in ["iOS","Android","Windows","macOS","Linux"]) and "Physical-device validation is not claimed" not in page.locator("#project-mqsio").text_content() and "لا ندّعي التحقق على أجهزة فعلية" not in page.locator("#project-mqsio").text_content())
             check(f"{width}: en live application link", launch.get_attribute("href") == "https://geocamera-chi.vercel.app/" and launch.get_attribute("target") == "_blank" and launch.get_attribute("download") is None and "noopener" in launch.get_attribute("rel"))
+            page.locator("#experience .timeline-item details summary").first.click()
+            check(f"{width}: experience details expand", page.locator("#experience .timeline-item details[open]").count() == 1)
             check(f"{width}: project details and CTA", page.locator(".project-card > details[open]").count() == 1)
             if PROFILE.get("cv"):
                 path, digest = EXPECTED_ASSETS["cv"]

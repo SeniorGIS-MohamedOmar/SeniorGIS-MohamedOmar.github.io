@@ -48,7 +48,155 @@
   "sectors": [],
   "education": [],
   "credentials": [],
-  "experience": [],
+  "experience": [
+    {
+      "id": "gulf-skylines",
+      "publicApproved": true,
+      "employer": "Gulf Skylines for Contracting Company",
+      "role": "GIS, Surveying & UAV Manager",
+      "start": "2025-12",
+      "end": null,
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "location": "NEOM",
+      "details": "Manage GIS, surveying and geospatial data for the natural reserve, supporting vegetation and environmental monitoring, irrigation and operational asset management. Lead spatial database restructuring, data governance, geospatial automation, quality assurance and technical reporting.",
+      "translations": {
+        "ar": {
+          "role": "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار",
+          "location": "نيوم",
+          "details": "قيادة أعمال نظم المعلومات الجغرافية والمساحة، والرصد البيئي والغطاء النباتي، وإدارة قواعد البيانات المكانية والأصول وشبكات الري، وحوكمة البيانات والأتمتة المكانية وضمان الجودة وإعداد التقارير الفنية."
+        }
+      }
+    },
+    {
+      "id": "4ei",
+      "publicApproved": true,
+      "employer": "4 Earth Intelligence (4EI)",
+      "role": "Senior GIS & Remote Sensing Specialist",
+      "start": "2024-01",
+      "end": "2024-12",
+      "countryCodes": [
+        "AE"
+      ],
+      "sectorIds": [],
+      "location": "",
+      "details": "Geospatial intelligence and GIS analysis, satellite imagery processing, land use and land cover mapping, spatial data integration and quality assurance. Coordinate international geospatial projects with multidisciplinary teams.",
+      "translations": {
+        "ar": {
+          "role": "أخصائي أول لنظم المعلومات الجغرافية والاستشعار عن بُعد",
+          "location": "",
+          "details": "التحليل والاستخبارات الجغرافية المكانية، ومعالجة صور الأقمار الصناعية، وتصنيف استخدامات الأراضي والغطاء الأرضي، وتكامل البيانات وضمان جودتها والتنسيق الفني للمشاريع الدولية."
+        }
+      }
+    },
+    {
+      "id": "tangis",
+      "publicApproved": true,
+      "employer": "Tanzania GIS & ICT Solutions (TANGIS) Limited",
+      "role": "Senior GIS & Remote Sensing Specialist",
+      "start": "2023-01",
+      "end": "2023-12",
+      "countryCodes": [
+        "TZ"
+      ],
+      "sectorIds": [],
+      "location": "",
+      "details": "Environmental and agricultural monitoring, natural resource analysis, vegetation assessment and land cover change detection. Integrate satellite imagery, UAV data and field observations, and document water resources and infrastructure.",
+      "translations": {
+        "ar": {
+          "role": "أخصائي أول لنظم المعلومات الجغرافية والاستشعار عن بُعد",
+          "location": "",
+          "details": "الرصد البيئي والزراعي، وتحليل الموارد الطبيعية والغطاء النباتي وتغيرات الغطاء الأرضي، والتصوير الجوي، وتكامل البيانات المكانية وتوثيق البنية التحتية والموارد المائية."
+        }
+      }
+    },
+    {
+      "id": "moeed-shaker",
+      "publicApproved": true,
+      "employer": "Moeed Shaker Engineering Office",
+      "role": "GIS, Surveying & UAV Manager",
+      "start": "2019-01",
+      "end": "2022-08",
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "location": "Asir Region",
+      "details": "Lead municipal GIS and surveying, cadastral mapping, urban planning data, road network re-planning and geodetic control. Integrate survey, CAD, GIS and aerial imagery and standardize spatial reference systems.",
+      "translations": {
+        "ar": {
+          "role": "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار",
+          "location": "منطقة عسير",
+          "details": "إدارة أعمال المساحة ونظم المعلومات الجغرافية للبلديات والمحافظات، والتخطيط الحضري وحصر الأراضي، وإعادة تخطيط شبكات الطرق وإدارة شبكات التحكم الجيوديسي وتوحيد الأنظمة الإحداثية."
+        }
+      }
+    },
+    {
+      "id": "saudi-turkish",
+      "publicApproved": true,
+      "employer": "Saudi Turkish Company",
+      "role": "GIS, Surveying & UAV Manager",
+      "start": "2016-11",
+      "end": "2018-11",
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "location": "Riyadh",
+      "details": "Lead GIS, surveying and data integration for the Riyadh City Tourism Guide. Develop spatial databases, analyze proximity and accessibility, produce maps and maintain spatial data quality.",
+      "translations": {
+        "ar": {
+          "role": "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار",
+          "location": "الرياض",
+          "details": "قيادة أعمال نظم المعلومات الجغرافية والمساحة لمشروع الدليل السياحي لمدينة الرياض، وبناء قواعد البيانات المكانية، وتحليل الوصول والقرب المكاني، وإنتاج الخرائط وضمان جودة البيانات."
+        }
+      }
+    },
+    {
+      "id": "wahaq",
+      "publicApproved": true,
+      "employer": "Wahaq Al-Otaibi Foundation for Roads & Bridges",
+      "role": "Land Surveyor",
+      "start": "2011-08",
+      "end": "2015-08",
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "location": "Rafha",
+      "details": "Conduct surveying for road and water infrastructure, wastewater and stormwater drainage networks. Prepare maps, engineering documentation and spatial data to support infrastructure planning and delivery.",
+      "translations": {
+        "ar": {
+          "role": "مسّاح أراضٍ",
+          "location": "رفحاء",
+          "details": "الأعمال المساحية لمشاريع الطرق والمياه والصرف وشبكات تصريف السيول، وإعداد الخرائط والمخططات والتوثيق الهندسي ودعم تخطيط وتنفيذ البنية التحتية."
+        }
+      }
+    },
+    {
+      "id": "al-fahad",
+      "publicApproved": true,
+      "employer": "Al-Fahad Trading, Industry & Contracting Co.",
+      "role": "Land Surveyor",
+      "start": "2008-08",
+      "end": "2010-08",
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "location": "Al-Qassim",
+      "details": "Survey water infrastructure and pipeline routes, prepare topographic and contour maps, calculate quantities and deliver engineering maps and technical documentation.",
+      "translations": {
+        "ar": {
+          "role": "مسّاح أراضٍ",
+          "location": "القصيم",
+          "details": "الأعمال المساحية لمشاريع البنية التحتية للمياه وخطوط الأنابيب، والرفع الطبوغرافي والخرائط الكنتورية وحساب الكميات والتوثيق الهندسي."
+        }
+      }
+    }
+  ],
   "expertise": [
     {
       "id": "gis",

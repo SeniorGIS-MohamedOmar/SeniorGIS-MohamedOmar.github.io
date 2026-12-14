@@ -66,3 +66,6 @@ The owner confirms active project field use and requests removal of the public d
 
 ## Owner-approved MQSIO project content — 2026-12-14
 At 11:18 UTC the owner explicitly approved the expanded bilingual MQSIO presentation, including the five approved axes, field-use statement and cross-platform design description. Preserve approved content and live application link unless explicitly requested otherwise. Reference development commit fb48327262f4f6ba3a9fc5bedb8e70f6e9451859; preview commit a57382b2e29f15fbcc5491803d3c4c6bc5270772; data blob d483c01f7567945591c788f2356695312fc0973f; locale blob d180f184b118094d70d04ead9c56f2f3f8f7b071. This is content approval, not approval for a production switch.
+
+## Experience preview — 2026-12-14
+Seven employment records from the approved Mohamed_Omar_GIS_CV_Profile.pdf, in reverse chronological order, with actual titles, dates, locations and concise bilingual responsibilities. The owner requested continuation after reviewing the proposed timeline. English employer names are retained in both locales; roles, locations and duties are localized. Career span is not continuous employment duration. No unapproved sector metrics or additional roles. Preview for owner review; no production switch.
