@@ -22,11 +22,23 @@ function nav(){
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&links.classList.contains("open")){close();toggle.focus()}});
  if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{const hit=entries.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(hit)active(hit.target.id)},{rootMargin:"-20% 0px -50% 0px",threshold:0});for(const s of qa("main section[id]"))observer.observe(s)}
 }
+// Fit the portrait column to the actual uncropped image, not a fixed reserve.
+function fitPortraitColumn(){
+ const layout=q(".about-layout"),frame=layout?.querySelector(".portrait-frame"),img=frame?.querySelector(".portrait"),copy=layout?.querySelector(".about-copy");
+ if(!frame||!img||!copy)return ()=>{};
+ const desktop=window.matchMedia("(min-width:851px)");let raf=0,disposed=false;
+ const fit=()=>{raf=0;if(disposed||!layout.isConnected)return;if(!desktop.matches){frame.style.removeProperty("--portrait-column");return}if(!img.complete||!img.naturalWidth)return;const width=img.getBoundingClientRect().width;if(width>0&&Math.abs(frame.getBoundingClientRect().width-width)>0.25)frame.style.setProperty("--portrait-column",width+"px")};
+ const schedule=()=>{if(!disposed&&!raf)raf=requestAnimationFrame(fit)};
+ const observer=typeof ResizeObserver==="function"?new ResizeObserver(schedule):null;observer?.observe(copy);
+ img.addEventListener("load",schedule);window.addEventListener("resize",schedule);desktop.addEventListener?.("change",schedule);schedule();
+ return ()=>{disposed=true;observer?.disconnect();img.removeEventListener("load",schedule);window.removeEventListener("resize",schedule);desktop.removeEventListener?.("change",schedule);if(raf)cancelAnimationFrame(raf)};
+}
 async function start(){
  const [data,catalog]=await Promise.all([json("../data/portfolio.json"),json("../data/locales.json")]);
  const errors=[...validatePortfolio(data),...validateLocales(catalog,data)];if(errors.length)throw Error(errors.join("; "));
  const i=createI18n(catalog,{storage:getStorage(),document,requested:new URL(location.href).searchParams.get("lang")});
- const render=()=>{applyText(i);renderPortfolioSections(data,i);renderMetrics(data,i);q("#hero-mesh").alt=i.locale==="ar"?"تصور توضيحي لأربع طبقات مكانية مترابطة":"Conceptual visualization of four connected geospatial layers";q("#development-note").textContent=i.locale==="ar"?"نسخة تطويرية — محتوى الأقسام قيد الاستكمال":"Development preview — section content is being completed";};
+ let stopPortraitFit=()=>{};
+ const render=()=>{stopPortraitFit();applyText(i);renderPortfolioSections(data,i);stopPortraitFit=fitPortraitColumn();renderMetrics(data,i);q("#hero-mesh").alt=i.locale==="ar"?"تصور توضيحي لأربع طبقات مكانية مترابطة":"Conceptual visualization of four connected geospatial layers";q("#development-note").textContent=i.locale==="ar"?"نسخة تطويرية — محتوى الأقسام قيد الاستكمال":"Development preview — section content is being completed";};
  i.subscribe(render);render();motion(i);nav();
  for(const btn of qa("[data-locale]"))btn.addEventListener("click",()=>{if(i.setLocale(btn.dataset.locale)){const url=new URL(location.href);url.searchParams.set("lang",i.locale);try{history.replaceState(null,"",url)}catch{}}});
  status.hidden=true;
