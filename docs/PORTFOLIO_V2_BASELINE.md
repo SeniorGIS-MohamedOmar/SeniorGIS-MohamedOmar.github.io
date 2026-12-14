@@ -1,0 +1,44 @@
+# Professional Portfolio V2.0 — Approved design baseline
+Date: 2026-12-14
+Status: Design approved; implementation and verification pending.
+## Visual identity
+Graphite Signature: graphite #202328, steel #30343B, deep burgundy #752D49, soft burgundy #B65D7A, silver #E3E5E8. Muted contour background. Montserrat Light 300 for name, uppercase, desktop 40px, mobile 26–30px, 2.5px tracking. No personal logo or M monogram.
+Hero English copy (locked):
+- PROFESSIONAL PORTFOLIO
+- MOHAMED OMAR
+- Geospatial Solutions & Projects Leader
+- GIS · Geospatial Automation · Remote Sensing · Geomatics
+- Explore my work
+Concept 04: Layered Spatial Intelligence Mesh. Four isometric layers: Spatial Grid, Vector Data, Terrain Model, Intelligence Network. Slow floating motion, moving network signals, subtle burgundy pulses, vertical data flow, scanning wave. Desktop right of hero text; responsive stacking on narrow screens; respect reduced motion. No globe. Illustration is conceptual, not project evidence.
+## Navigation
+Home / About / Experience / Expertise / Projects / Insights / Contact. Sticky navigation, subtle active underline, responsive and accessible.
+## About
+Portrait in a simple vertical rectangular frame; personal information (name, birth information, nationality, residence, languages) only as explicitly approved for public release. Omit missing/unapproved fields. Brief introduction (approved English text):
+A geospatial professional with a career spanning more than 17 years and international experience across Saudi Arabia, the United Arab Emirates, and Tanzania.
+Specialized in GIS, geospatial automation, remote sensing, and geomatics, with expertise in project leadership and integrated geospatial solutions.
+Focused on transforming complex spatial data into practical solutions that support effective decision-making and operational efficiency.
+Education and professional credentials: compact, verified details only. View CV and Download CV use one approved public PDF; hide until available.
+## Experience
+Interactive career timeline, newest first. Employer, actual role, country and period; expandable details. Do not invent dates or roles.
+## Expertise
+Eight expandable cards, short summaries and skills/tools, no invented proficiency scores. Extensible data-driven catalog.
+1. GIS & Spatial Analysis: Advanced GIS, spatial analysis/modeling, cartography, network analysis, Web GIS, raster/vector analysis. ArcGIS Pro, QGIS, ArcGIS Online, Global Mapper, Google Earth Pro, Surfer.
+2. Geospatial Automation: GIS programming, workflow automation, application development, QGIS plugins, API integration, ETL, automated QA/QC, processing, systems integration. Python, PyQGIS, ArcPy, GeoPandas, Pandas, GDAL/OGR, SQL, Matplotlib, Git/GitHub.
+3. Remote Sensing: Earth observation, multispectral/spectral analysis, satellite imagery processing, SAR, NDVI/NDRE, change detection, time series, LULC, vegetation/ecosystem monitoring, environmental analysis. GEE, ESA SNAP, Copernicus, Sentinel-1/2, Landsat, FERM, SEPAL/Open Foris, ArcGIS Pro, QGIS. Additional skills only on approval.
+4. Geomatics: geodetic/topographic/cadastral/engineering surveying, GNSS/GPS, RTK/PPK, UAV, photogrammetry, point clouds, 3D reconstruction, coordinate transformation, control networks, spatial accuracy, DSM/DTM, orthomosaics. AutoCAD, Civil 3D, Pix4D, Agisoft Metashape, CloudCompare, Total Station, GNSS receivers, Digital Level, UAV.
+5. Spatial Data Management: spatial database design, architecture, modeling, governance, dictionaries, integration, QA/QC, topology, metadata, standardization, integrity, audit/traceability, interoperability. PostgreSQL, PostGIS, SQL, Spatial SQL, GeoPackage, Esri Geodatabase, ArcGIS Pro, QGIS, GDAL/OGR.
+6. GeoAI & Digital Technologies: AI, GeoAI, AI-assisted spatial analysis, AI-ready datasets, Digital Twin technologies, BIM–GIS integration, 3D spatial technologies, intelligent processing, digital systems integration. Python, AI APIs, ArcGIS Pro, QGIS, GEE, Git/GitHub. No unsupported claims of completed models or applications.
+7. Asset Management: GIS asset management, inventory, identification, modeling, infrastructure and utility mapping, irrigation network analysis, lifecycle management, maintenance planning, operational monitoring, integration, technical documentation. ArcGIS Pro, QGIS, PostgreSQL, PostGIS, Field Maps, Survey123, Dashboards, Python.
+8. Project Leadership: project management, technical leadership, strategic planning, team management, coordination, operational management, stakeholders, quality, international collaboration, technical reporting, knowledge transfer, decision support. No unverified credentials.
+## Projects
+Visual gallery of approved public work, original execution period, title, category, genuine authorized visual. Expandable Dynamic Project Documentation Framework: overview; problem statement; philosophy; objectives; methodology; operational study; system architecture; technologies/tools; results/deliverables; user guide; gallery; resources. Hide absent/inapplicable sections. Keep original execution dates distinct from publication, modification and digitization. No unnecessary visible filters. Only publish cleared material; no private code, client records or confidential data in public repository (including branches/history).
+## Insights
+Technical Studies, Spatial Analytics, Technical Reports, Methods & Innovations. Hide empty categories; cross-link related project instead of duplication.
+## Contact
+Email, phone (only cleared details), LinkedIn, GitHub, secondary website. No nonfunctional contact form. Dynamic copyright year and actual last public content update. 
+## Dynamic Portfolio Metrics Engine
+One central approved public dataset for both hosts and both languages. Unique IDs independent of locale. Career span from original start date/year, updated at completion of each calendar year as requested; label career span, not accumulated employment duration. Published projects count only unique approved published entries. Countries and sectors are deduplicated from approved experience/project records. Four core specializations are independent of eight expertise cards. Clients and beneficiaries are distinct; count only verified non-overlapping data; hide unsupported indicators. Historical aggregate attestations are not individual client records and must not be double-counted with future digitization. No personal identifiers in public data. Actual last update from release/content metadata, never today's date on each page load. All metrics functional or omitted.
+## Localization
+English default; Arabic full RTL, reviewed technical translations, language preference persisted. Shared IDs and facts, no duplicated counts. Locale-specific accessible labels and SEO; allow future locales without schema rewrite. Keep English approved copy intact.
+## Release and acceptance
+Develop independently from main; preserve currently deployed V1. Use responsive accessible web-native implementation, no heavy dependency unless needed. Test EN/AR, navigation, animation/reduced motion, keyboard, mobile layout, missing-content handling, metrics deduplication and date behavior. Verify links and content permissions before deployment. Both GitHub Pages and Cloudflare Workers must serve the same approved version. Cloudflare access/deployment not yet verified. Public branch is not private staging; exclude private assets and data from every commit. No merge or production switch before validation and user approval.
