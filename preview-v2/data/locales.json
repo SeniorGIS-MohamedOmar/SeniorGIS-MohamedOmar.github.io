@@ -70,7 +70,8 @@
           "conceptualPreview": "Conceptual visualization",
           "ownership": "MOHAMED OMAR — All Rights Reserved",
           "historicalAggregate": "Historical aggregate reported by the portfolio owner",
-          "launchApplication": "Launch Live Application"
+          "launchApplication": "Launch Live Application",
+          "organizations": "Organizations"
         },
         "sections": {
           "objectives": "Project Objective",
@@ -154,7 +155,8 @@
           "conceptualPreview": "تصور توضيحي",
           "ownership": "محمد عمر — جميع الحقوق محفوظة",
           "historicalAggregate": "إجمالي تاريخي وفق إفادة صاحب الملف المهني",
-          "launchApplication": "تجربة التطبيق مباشرةً"
+          "launchApplication": "تجربة التطبيق مباشرةً",
+          "organizations": "جهات العمل"
         },
         "sections": {
           "objectives": "هدف المشروع",
