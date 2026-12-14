@@ -296,7 +296,8 @@
           "IndexedDB"
         ],
         "capabilities": "Documented capabilities include WGS84 and UTM coordinates, location-stamped media, local-first storage, offline operation, and CSV, ZIP, Excel and Word exports. Physical-device validation is not claimed here."
-      }
+      },
+      "liveUrl": "https://geocamera-chi.vercel.app/"
     }
   ],
   "insightCategories": [
