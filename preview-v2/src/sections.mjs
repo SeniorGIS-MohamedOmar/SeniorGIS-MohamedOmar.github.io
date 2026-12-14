@@ -33,7 +33,7 @@ export function renderPortfolioSections(data,i,doc=document){
  function detail(title){const d=el("details",null,"section-detail");d.append(el("summary",title));return d}
  const about=reset("about"),layout=el("div",null,"about-layout"),copy=el("div",null,"about-copy");
  const portrait=localAsset(data.profile.portrait,"image");
- if(portrait){const image=el("img",null,"portrait");image.src=portrait;image.alt=i.get("hero.name");image.loading="lazy";image.draggable=false;layout.append(image)}
+ if(portrait){const frame=el("div",null,"portrait-frame"),image=el("img",null,"portrait");image.src=portrait;image.alt=i.get("hero.name");image.loading="lazy";image.draggable=false;frame.append(image);layout.append(frame)}
  for(const p of i.get("about.intro"))copy.append(el("p",careerIntro(p,data,i.locale)));layout.append(copy);about.append(layout);
  const facts=block(label("personalInformation")),dl=el("dl",null,"personal-facts");
  const languages=data.profile.languages.map(x=>{try{return new Intl.DisplayNames([i.locale],{type:"language"}).of(x)}catch{return x}}).join(" · ");
