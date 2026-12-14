@@ -317,7 +317,12 @@
         "Land Use & Land Cover",
         "Vegetation Monitoring",
         "Ecosystem Monitoring",
-        "Environmental Analysis"
+        "Environmental Analysis",
+        "SAR–Optical Fusion",
+        "SDG 15.3.1",
+        "IUCN Ecosystem Typology",
+        "Dynamic World",
+        "CORINE Classification"
       ],
       "tools": [
         "Google Earth Engine",
@@ -409,7 +414,9 @@
         "BIM–GIS Integration",
         "3D Spatial Technologies",
         "Intelligent Data Processing",
-        "Digital Systems Integration"
+        "Digital Systems Integration",
+        "Rapid Mapping & Damage Assessment",
+        "Geospatial Annotation"
       ],
       "tools": [
         "Python",
