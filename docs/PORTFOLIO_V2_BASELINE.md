@@ -69,3 +69,6 @@ At 11:18 UTC the owner explicitly approved the expanded bilingual MQSIO presenta
 
 ## Experience preview — 2026-12-14
 Seven employment records from the approved Mohamed_Omar_GIS_CV_Profile.pdf, in reverse chronological order, with actual titles, dates, locations and concise bilingual responsibilities. The owner requested continuation after reviewing the proposed timeline. English employer names are retained in both locales; roles, locations and duties are localized. Career span is not continuous employment duration. No unapproved sector metrics or additional roles. Preview for owner review; no production switch.
+
+## Owner-approved Experience timeline — 2026-12-14
+At 11:31 UTC the owner explicitly approved the seven-record bilingual professional experience section, including the career timeline, role titles, employer names, locations, periods, expandable responsibilities and dynamic career-span, organizations and countries metrics. Preserve approved experience records and layout unless explicitly requested otherwise. Reference development commit 36d9889a4ce6203499011a419293100c4816d473; preview commit b27ed4d2c6c7900897ceea06bdba32d74cab49bc. Approval concerns this section, not the production switch. Next section: education and professional credentials.
