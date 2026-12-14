@@ -1,3 +1,4 @@
+import {renderMetrics} from "./metrics.mjs";
 import {createI18n,validateLocales} from "./i18n.mjs";
 import {renderPortfolioSections} from "./sections.mjs";
 import {validatePortfolio} from "./data-contract.mjs";
@@ -25,7 +26,7 @@ async function start(){
  const [data,catalog]=await Promise.all([json("../data/portfolio.json"),json("../data/locales.json")]);
  const errors=[...validatePortfolio(data),...validateLocales(catalog,data)];if(errors.length)throw Error(errors.join("; "));
  const i=createI18n(catalog,{storage:getStorage(),document,requested:new URL(location.href).searchParams.get("lang")});
- const render=()=>{applyText(i);renderPortfolioSections(data,i);q("#hero-mesh").alt=i.locale==="ar"?"تصور توضيحي لأربع طبقات مكانية مترابطة":"Conceptual visualization of four connected geospatial layers";q("#development-note").textContent=i.locale==="ar"?"نسخة تطويرية — محتوى الأقسام قيد الاستكمال":"Development preview — section content is being completed";};
+ const render=()=>{applyText(i);renderPortfolioSections(data,i);renderMetrics(data,i);q("#hero-mesh").alt=i.locale==="ar"?"تصور توضيحي لأربع طبقات مكانية مترابطة":"Conceptual visualization of four connected geospatial layers";q("#development-note").textContent=i.locale==="ar"?"نسخة تطويرية — محتوى الأقسام قيد الاستكمال":"Development preview — section content is being completed";};
  i.subscribe(render);render();motion(i);nav();
  for(const btn of qa("[data-locale]"))btn.addEventListener("click",()=>{if(i.setLocale(btn.dataset.locale)){const url=new URL(location.href);url.searchParams.set("lang",i.locale);try{history.replaceState(null,"",url)}catch{}}});
  status.hidden=true;
