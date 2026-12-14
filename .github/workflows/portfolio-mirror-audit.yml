@@ -1,0 +1,47 @@
+name: Portfolio production mirror verification
+on:
+  push:
+    branches: ['development/portfolio-v2']
+    paths: ['.github/workflows/portfolio-mirror-audit.yml']
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c8c47e6e047e3e15c45617af83b37ec863f6b48b
+      - name: Verify both public sites against official release bytes
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from concurrent.futures import ThreadPoolExecutor
+          roots = ["https://seniorgis-mohamedomar.github.io/", "https://bold-resonance-randharbi.roode7n.workers.dev/"]
+          files = [Path("index.html")] + sorted(p for d in ("assets", "data", "src") for p in Path(d).rglob("*") if p.is_file())
+          assert len(files) == 13, files
+          release = json.loads(Path("data/portfolio.json").read_text())["release"]
+          assert release["version"] == "2.0.0", release
+          def probe(pair):
+              root, path = pair
+              url = root + ("" if str(path) == "index.html" else path.as_posix())
+              expected = hashlib.sha256(path.read_bytes()).hexdigest()
+              try:
+                  req = Request(url, headers={"User-Agent":"Portfolio-Mirror-Audit/2.0","Accept-Encoding":"identity","Cache-Control":"no-cache"})
+                  with urlopen(req, timeout=20) as res:
+                      actual = hashlib.sha256(res.read()).hexdigest()
+                      return {"site":root,"file":str(path),"status":res.status,"match":actual==expected,"expected":expected,"actual":actual}
+              except Exception as e:
+                  return {"site":root,"file":str(path),"match":False,"error":str(e)}
+          with ThreadPoolExecutor(max_workers=6) as pool:
+              results=list(pool.map(probe,[(root,p) for root in roots for p in files]))
+          for item in results:
+              print(json.dumps(item),flush=True)
+          for root in roots:
+              subset=[r for r in results if r["site"]==root]
+              print("MIRROR SUMMARY",root,sum(r["match"] for r in subset),"/",len(subset),flush=True)
+          assert all(r["match"] for r in results),"Published files are not yet byte-identical to the official release."
+          PY
