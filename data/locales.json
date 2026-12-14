@@ -1,0 +1,341 @@
+{
+  "defaultLocale": "en",
+  "locales": {
+    "en": {
+      "direction": "ltr",
+      "messages": {
+        "language": "English",
+        "nav": {
+          "home": "Home",
+          "about": "About",
+          "experience": "Experience",
+          "expertise": "Expertise",
+          "projects": "Projects",
+          "insights": "Insights",
+          "contact": "Contact"
+        },
+        "hero": {
+          "eyebrow": "PROFESSIONAL PORTFOLIO",
+          "name": "MOHAMED OMAR",
+          "headline": "Geospatial Solutions & Projects Leader",
+          "specializations": "GIS · Geospatial Automation · Remote Sensing · Geomatics",
+          "cta": "Explore my work"
+        },
+        "about": {
+          "title": "About Me",
+          "intro": [
+            "A geospatial professional with a career spanning more than 17 years and international experience across Saudi Arabia, the United Arab Emirates, and Tanzania.",
+            "Specialized in GIS, geospatial automation, remote sensing, and geomatics, with expertise in project leadership and integrated geospatial solutions.",
+            "Focused on transforming complex spatial data into practical solutions that support effective decision-making and operational efficiency."
+          ]
+        },
+        "labels": {
+          "personalInformation": "Personal Information",
+          "fullName": "Full Name",
+          "birthYear": "Birth Year",
+          "nationality": "Nationality",
+          "residence": "Current Residence",
+          "languages": "Languages",
+          "education": "Education",
+          "credentials": "Professional Credentials",
+          "viewCV": "View CV",
+          "downloadCV": "Download CV",
+          "careerHighlights": "Career Highlights",
+          "careerSpan": "Years of Career Span",
+          "countries": "Countries of Experience",
+          "specializations": "Core Specializations",
+          "sectors": "Industry Sectors",
+          "beneficiaries": "Individuals Served",
+          "clients": "Clients",
+          "publishedProjects": "Published Projects",
+          "viewDetails": "View details",
+          "capabilities": "Core Capabilities",
+          "tools": "Technologies & Tools",
+          "viewExpertise": "View Expertise",
+          "viewProject": "View Project",
+          "explore": "Explore",
+          "present": "Present",
+          "email": "Email",
+          "phone": "Phone",
+          "website": "Personal Website",
+          "connect": "Let's Connect",
+          "contactIntro": "Open to professional opportunities, geospatial projects and technical collaboration.",
+          "lastUpdated": "Last Updated",
+          "copyright": "All Rights Reserved",
+          "menu": "Main navigation",
+          "language": "Language",
+          "close": "Close",
+          "skip": "Skip to content",
+          "empty": "No published content yet.",
+          "conceptualPreview": "Conceptual visualization",
+          "ownership": "MOHAMED OMAR — All Rights Reserved",
+          "historicalAggregate": "Historical aggregate reported by the portfolio owner"
+        },
+        "sections": {
+          "overview": "Project Overview",
+          "problem": "Problem Statement",
+          "philosophy": "Project Philosophy",
+          "objectives": "Project Objectives",
+          "methodology": "Methodology",
+          "operationalStudy": "Operational Study",
+          "architecture": "System Architecture",
+          "technologies": "Technologies & Tools",
+          "results": "Results & Deliverables",
+          "userGuide": "User Guide",
+          "capabilities": "Documented Capabilities",
+          "gallery": "Project Gallery",
+          "resources": "Project Resources"
+        },
+        "meta": {
+          "title": "Mohamed Omar | Professional Geospatial Portfolio",
+          "description": "Professional portfolio of Mohamed Omar — GIS, geospatial automation, remote sensing and geomatics."
+        }
+      }
+    },
+    "ar": {
+      "direction": "rtl",
+      "messages": {
+        "language": "العربية",
+        "nav": {
+          "home": "الرئيسية",
+          "about": "نبذة عني",
+          "experience": "الخبرات",
+          "expertise": "التخصصات",
+          "projects": "المشاريع",
+          "insights": "الرؤى والتحليلات",
+          "contact": "التواصل"
+        },
+        "hero": {
+          "eyebrow": "الملف المهني",
+          "name": "محمد عمر",
+          "headline": "قيادة المشاريع والحلول الجغرافية المكانية",
+          "specializations": "نظم المعلومات الجغرافية · الأتمتة الجغرافية المكانية · الاستشعار عن بعد · الجيوماتكس",
+          "cta": "استعرض أعمالي"
+        },
+        "about": {
+          "title": "نبذة عني",
+          "intro": [
+            "متخصص في التقنيات الجغرافية المكانية، بمسيرة مهنية تمتد لأكثر من 17 عامًا، وخبرات دولية في المملكة العربية السعودية والإمارات العربية المتحدة وتنزانيا.",
+            "متخصص في نظم المعلومات الجغرافية والأتمتة الجغرافية المكانية والاستشعار عن بعد والجيوماتكس، مع خبرة في قيادة المشاريع وتطوير الحلول الجغرافية المكانية المتكاملة.",
+            "أركز على تحويل البيانات المكانية المعقدة إلى حلول عملية تدعم اتخاذ القرار ورفع الكفاءة التشغيلية."
+          ]
+        },
+        "labels": {
+          "personalInformation": "البيانات الشخصية",
+          "fullName": "الاسم الكامل",
+          "birthYear": "سنة الميلاد",
+          "nationality": "الجنسية",
+          "residence": "بلد الإقامة",
+          "languages": "اللغات",
+          "education": "المؤهلات العلمية",
+          "credentials": "الاعتمادات المهنية",
+          "viewCV": "عرض السيرة الذاتية",
+          "downloadCV": "تحميل السيرة الذاتية",
+          "careerHighlights": "أبرز مؤشرات المسيرة",
+          "careerSpan": "سنوات امتداد المسيرة المهنية",
+          "countries": "دول الخبرة المهنية",
+          "specializations": "التخصصات الأساسية",
+          "sectors": "القطاعات المهنية",
+          "beneficiaries": "الأفراد المستفيدون",
+          "clients": "العملاء",
+          "publishedProjects": "المشاريع المنشورة",
+          "viewDetails": "عرض التفاصيل",
+          "capabilities": "القدرات الأساسية",
+          "tools": "التقنيات والأدوات",
+          "viewExpertise": "عرض التخصص",
+          "viewProject": "عرض المشروع",
+          "explore": "استكشف",
+          "present": "حتى الآن",
+          "email": "البريد الإلكتروني",
+          "phone": "الهاتف",
+          "website": "الموقع الشخصي",
+          "connect": "لنتواصل",
+          "contactIntro": "منفتح على الفرص المهنية والمشاريع الجغرافية المكانية والتعاون التقني.",
+          "lastUpdated": "آخر تحديث",
+          "copyright": "جميع الحقوق محفوظة",
+          "menu": "القائمة الرئيسية",
+          "language": "اللغة",
+          "close": "إغلاق",
+          "skip": "انتقل إلى المحتوى",
+          "empty": "لا يوجد محتوى منشور حتى الآن.",
+          "conceptualPreview": "تصور توضيحي",
+          "ownership": "محمد عمر — جميع الحقوق محفوظة",
+          "historicalAggregate": "إجمالي تاريخي وفق إفادة صاحب الملف المهني"
+        },
+        "sections": {
+          "overview": "نبذة عن المشروع",
+          "problem": "المشكلة",
+          "philosophy": "فلسفة المشروع",
+          "objectives": "الأهداف",
+          "methodology": "المنهجية",
+          "operationalStudy": "الدراسة التشغيلية",
+          "architecture": "معمارية النظام",
+          "technologies": "التقنيات والأدوات",
+          "results": "النتائج والمخرجات",
+          "userGuide": "دليل الاستخدام",
+          "capabilities": "القدرات الموثقة",
+          "gallery": "معرض المشروع",
+          "resources": "موارد المشروع"
+        },
+        "meta": {
+          "title": "محمد عمر | الملف المهني الجغرافي المكاني",
+          "description": "الملف المهني لمحمد عمر — نظم المعلومات الجغرافية والأتمتة المكانية والاستشعار عن بعد والجيوماتكس."
+        },
+        "expertise": {
+          "gis": {
+            "title": "نظم المعلومات الجغرافية والتحليل المكاني",
+            "summary": "التحليل المكاني والنمذجة الجغرافية وإنتاج الخرائط الرقمية ودعم القرار المكاني.",
+            "skills": {
+              "Advanced GIS": "نظم المعلومات الجغرافية المتقدمة",
+              "Spatial Analysis": "التحليل المكاني",
+              "Spatial Modeling": "النمذجة المكانية",
+              "Cartography": "علم الخرائط",
+              "Network Analysis": "تحليل الشبكات",
+              "Web GIS": "نظم المعلومات الجغرافية عبر الويب",
+              "Raster & Vector Analysis": "تحليل البيانات النقطية والمتجهة"
+            }
+          },
+          "automation": {
+            "title": "الأتمتة الجغرافية المكانية",
+            "summary": "تطوير سير العمل المكاني المؤتمت وأدوات المعالجة الذكية والتطبيقات المخصصة والحلول الرقمية المتكاملة.",
+            "skills": {
+              "GIS Programming": "برمجة نظم المعلومات الجغرافية",
+              "Workflow Automation": "أتمتة سير العمل",
+              "Application Development": "تطوير التطبيقات",
+              "QGIS Plugin Development": "تطوير إضافات QGIS",
+              "API Integration": "تكامل واجهات البرمجة",
+              "Geospatial ETL": "استخراج وتحويل وتحميل البيانات المكانية",
+              "Automated QA/QC": "أتمتة ضمان الجودة وضبطها",
+              "Data Processing": "معالجة البيانات",
+              "System Integration": "تكامل الأنظمة"
+            }
+          },
+          "remote-sensing": {
+            "title": "الاستشعار عن بعد",
+            "summary": "معالجة صور الأقمار الصناعية ومراقبة الأرض والبيئة لدعم التحليل المكاني واتخاذ القرار المستند إلى الأدلة.",
+            "skills": {
+              "Earth Observation": "مراقبة الأرض",
+              "Multispectral Analysis": "التحليل متعدد الأطياف",
+              "Satellite Imagery Processing": "معالجة صور الأقمار الصناعية",
+              "Spectral Analysis": "التحليل الطيفي",
+              "SAR": "رادار الفتحة الاصطناعية (SAR)",
+              "NDVI & NDRE": "مؤشرا NDVI وNDRE",
+              "Change Detection": "كشف التغيرات",
+              "Time-Series Analysis": "تحليل السلاسل الزمنية",
+              "Land Use & Land Cover": "استخدامات الأراضي والغطاء الأرضي",
+              "Vegetation Monitoring": "مراقبة الغطاء النباتي",
+              "Ecosystem Monitoring": "مراقبة النظم البيئية",
+              "Environmental Analysis": "التحليل البيئي"
+            }
+          },
+          "geomatics": {
+            "title": "الجيوماتكس",
+            "summary": "المساحة الدقيقة وتحديد المواقع الجيوديسي والمسح بالطائرات دون طيار والفوتوجرامتري واقتناء البيانات المكانية ثلاثية الأبعاد.",
+            "skills": {
+              "Geodetic Surveying": "المساحة الجيوديسية",
+              "Topographic Surveying": "المساحة الطبوغرافية",
+              "Cadastral Surveying": "المساحة العقارية",
+              "Engineering Surveying": "المساحة الهندسية",
+              "GNSS / GPS": "GNSS / GPS",
+              "RTK / PPK": "RTK / PPK",
+              "UAV Mapping": "المسح بالطائرات دون طيار",
+              "Photogrammetry": "الفوتوجرامتري",
+              "Point Cloud Processing": "معالجة السحب النقطية",
+              "3D Reconstruction": "إعادة البناء ثلاثي الأبعاد",
+              "Coordinate Transformation": "تحويل الإحداثيات",
+              "Geodetic Control Networks": "شبكات التحكم الجيوديسي",
+              "Spatial Accuracy Assessment": "تقييم الدقة المكانية",
+              "DSM / DTM": "نماذج السطح والتضاريس الرقمية DSM / DTM",
+              "Orthomosaic Generation": "إنتاج الصور المصححة هندسيًا المجمعة"
+            }
+          },
+          "data": {
+            "title": "إدارة البيانات المكانية",
+            "summary": "تصميم قواعد البيانات المكانية وإدارتها وتكاملها مع التركيز على الجودة والحوكمة والسلامة والتشغيل البيني.",
+            "skills": {
+              "Spatial Database Design": "تصميم قواعد البيانات المكانية",
+              "Geospatial Data Architecture": "معمارية البيانات الجغرافية المكانية",
+              "Data Modeling": "نمذجة البيانات",
+              "Data Governance": "حوكمة البيانات",
+              "Data Dictionaries": "قواميس البيانات",
+              "Data Integration": "تكامل البيانات",
+              "QA/QC": "ضمان الجودة وضبطها",
+              "Topology Validation": "التحقق الطوبولوجي",
+              "Metadata Management": "إدارة البيانات الوصفية",
+              "Data Standardization": "توحيد معايير البيانات",
+              "Data Integrity": "سلامة البيانات",
+              "Audit & Traceability": "التدقيق وقابلية التتبع",
+              "Data Interoperability": "التشغيل البيني للبيانات"
+            }
+          },
+          "geoai": {
+            "title": "الذكاء الاصطناعي الجغرافي والتقنيات الرقمية",
+            "summary": "دمج الذكاء الاصطناعي والتقنيات الرقمية المتقدمة في التحليل المكاني ومعالجة البيانات والحلول المكانية الذكية.",
+            "skills": {
+              "Artificial Intelligence (AI)": "الذكاء الاصطناعي (AI)",
+              "Geospatial AI (GeoAI)": "الذكاء الاصطناعي الجغرافي (GeoAI)",
+              "AI-Assisted Spatial Analysis": "التحليل المكاني المدعوم بالذكاء الاصطناعي",
+              "AI-Ready Geospatial Datasets": "بيانات مكانية مهيأة للذكاء الاصطناعي",
+              "Digital Twin Technologies": "تقنيات التوأم الرقمي",
+              "BIM–GIS Integration": "تكامل BIM وGIS",
+              "3D Spatial Technologies": "التقنيات المكانية ثلاثية الأبعاد",
+              "Intelligent Data Processing": "المعالجة الذكية للبيانات",
+              "Digital Systems Integration": "تكامل الأنظمة الرقمية"
+            }
+          },
+          "assets": {
+            "title": "إدارة الأصول",
+            "summary": "إدارة الأصول باستخدام نظم المعلومات الجغرافية ورسم خرائط البنية التحتية وتحليل الشبكات والمراقبة التشغيلية.",
+            "skills": {
+              "GIS-Based Asset Management": "إدارة الأصول بنظم المعلومات الجغرافية",
+              "Asset Inventory": "حصر الأصول",
+              "Asset Identification": "تعريف الأصول",
+              "Asset Data Modeling": "نمذجة بيانات الأصول",
+              "Infrastructure Mapping": "خرائط البنية التحتية",
+              "Utility Network Mapping": "خرائط شبكات المرافق",
+              "Irrigation Network Analysis": "تحليل شبكات الري",
+              "Asset Lifecycle Management": "إدارة دورة حياة الأصول",
+              "Maintenance Planning": "تخطيط الصيانة",
+              "Operational Monitoring": "المراقبة التشغيلية",
+              "Asset Data Integration": "تكامل بيانات الأصول",
+              "Technical Documentation": "التوثيق الفني"
+            }
+          },
+          "leadership": {
+            "title": "قيادة المشاريع",
+            "summary": "قيادة المشاريع الجغرافية المكانية متعددة التخصصات وتنسيق الفرق الفنية ودعم التخطيط الاستراتيجي والتميز التشغيلي.",
+            "skills": {
+              "Project Management": "إدارة المشاريع",
+              "Technical Leadership": "القيادة الفنية",
+              "Strategic Planning": "التخطيط الاستراتيجي",
+              "Team Management": "إدارة الفرق",
+              "Project Coordination": "تنسيق المشاريع",
+              "Operational Management": "الإدارة التشغيلية",
+              "Stakeholder Coordination": "التنسيق مع أصحاب المصلحة",
+              "Quality Management": "إدارة الجودة",
+              "International Collaboration": "التعاون الدولي",
+              "Technical Reporting": "إعداد التقارير الفنية",
+              "Knowledge Transfer": "نقل المعرفة",
+              "Decision Support": "دعم اتخاذ القرار"
+            }
+          }
+        },
+        "projects": {
+          "mqsio": {
+            "title": "MQSIO — التوثيق الميداني الجغرافي المكاني",
+            "sections": {
+              "overview": "تطبيق ويب تقدمي للتصوير الميداني وتسجيل الفيديو والتوثيق المرتبط بالموقع الجغرافي وإعداد تقارير المعاينة.",
+              "capabilities": "تشمل القدرات الموثقة إحداثيات WGS84 وUTM والوسائط المرتبطة بالموقع والتخزين المحلي أولًا والعمل دون اتصال والتصدير بصيغ CSV وZIP وExcel وWord. لا ندّعي هنا إجراء تحقق على أجهزة فعلية."
+            }
+          }
+        },
+        "insightCategories": {
+          "studies": "الدراسات الفنية",
+          "analytics": "التحليلات المكانية",
+          "reports": "التقارير الفنية",
+          "methods": "المنهجيات والابتكارات"
+        }
+      }
+    }
+  }
+}
