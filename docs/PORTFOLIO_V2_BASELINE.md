@@ -81,3 +81,6 @@ After reviewing the eight existing expertise cards against the approved CV, the 
 
 ## Insights preview — 2026-12-14
 Four bilingual, sanitized professional summaries from the approved CV's Selected Projects section: independent FERM/SEPAL case study, GIS asset-management technical study (software ongoing), multi-temporal vegetation analysis, and applied GeoAI workflows. Execution dates are retained. The website's published flag means portfolio visibility, not scholarly publication. No original reports, client identifiers, geographic boundary data, quantitative results or source files are published here. The FERM study explicitly distinguishes dataset classifications from validated restoration outcomes. No change to approved projects, experience, qualifications or expertise. Preview for review, not production switch.
+
+## Contact preview — 2026-12-14
+Add the email and telephone exactly as supplied in the owner-approved publicly downloadable CV. Existing LinkedIn, GitHub and secondary website URLs remain unchanged. The CV contains an alternative LinkedIn path; do not silently replace the existing site link. Obtain owner confirmation of the preferred LinkedIn URL before final release. External destination reachability and Cloudflare parity still require final verification. No changes to previously reviewed sections; no production switch.
