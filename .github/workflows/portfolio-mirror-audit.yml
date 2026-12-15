@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c8c47e6e047e3e15c45617af83b37ec863f6b48b
+          ref: f65e1c2883b60485b0481ef1a14da13311c34381
       - name: Verify both public sites against official release bytes
         run: |
           python3 - <<'PY'
@@ -20,7 +20,7 @@ jobs:
           from pathlib import Path
           from urllib.request import Request, urlopen
           from concurrent.futures import ThreadPoolExecutor
-          roots = ["https://seniorgis-mohamedomar.github.io/", "https://bold-resonance-randharbi.roode7n.workers.dev/"]
+          roots = ["https://seniorgis-mohamedomar.github.io/", "https://seniorgis-portfolio.ceo-mohamedomar.workers.dev/"]
           files = [Path("index.html")] + sorted(p for d in ("assets", "data", "src") for p in Path(d).rglob("*") if p.is_file())
           assert len(files) == 13, files
           release = json.loads(Path("data/portfolio.json").read_text())["release"]
