@@ -12,11 +12,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: f65e1c2883b60485b0481ef1a14da13311c34381
+          ref: 28334e8483aa17cce14095566924e909b4113576
       - name: Verify both public sites against official release bytes
         run: |
           python3 - <<'PY'
-          import hashlib, json
+          import hashlib, json, time
           from pathlib import Path
           from urllib.request import Request, urlopen
           from concurrent.futures import ThreadPoolExecutor
@@ -36,8 +36,12 @@ jobs:
                       return {"site":root,"file":str(path),"status":res.status,"match":actual==expected,"expected":expected,"actual":actual}
               except Exception as e:
                   return {"site":root,"file":str(path),"match":False,"error":str(e)}
-          with ThreadPoolExecutor(max_workers=6) as pool:
-              results=list(pool.map(probe,[(root,p) for root in roots for p in files]))
+          for attempt in range(8):
+              with ThreadPoolExecutor(max_workers=6) as pool:
+                  results=list(pool.map(probe,[(root,p) for root in roots for p in files]))
+              print('ATTEMPT', attempt+1, 'MATCHED', sum(r['match'] for r in results), '/', len(results), flush=True)
+              if all(r['match'] for r in results): break
+              if attempt < 7: time.sleep(15)
           for item in results:
               print(json.dumps(item),flush=True)
           for root in roots:
