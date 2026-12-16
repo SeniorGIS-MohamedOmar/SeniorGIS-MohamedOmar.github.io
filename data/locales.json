@@ -16,7 +16,7 @@
         },
         "hero": {
           "eyebrow": "PROFESSIONAL PORTFOLIO",
-          "name": "MOHAMED OMAR",
+          "name": "MOHAMED OMAR SALEH",
           "headline": "Geospatial Solutions & Projects Leader",
           "specializations": "GIS · Geospatial Automation · Remote Sensing · Geomatics",
           "cta": "Explore my work"
@@ -68,7 +68,7 @@
           "skip": "Skip to content",
           "empty": "No published content yet.",
           "conceptualPreview": "Conceptual visualization",
-          "ownership": "MOHAMED OMAR — All Rights Reserved",
+          "ownership": "MOHAMED OMAR SALEH — All Rights Reserved",
           "historicalAggregate": "Historical aggregate reported by the portfolio owner",
           "launchApplication": "Launch Live Application",
           "organizations": "Organizations"
@@ -81,8 +81,8 @@
           "architecture": "Operational Architecture"
         },
         "meta": {
-          "title": "Mohamed Omar | Professional Geospatial Portfolio",
-          "description": "Professional portfolio of Mohamed Omar — GIS, geospatial automation, remote sensing and geomatics."
+          "title": "Mohamed Omar Saleh | Professional Geospatial Portfolio",
+          "description": "Professional portfolio of Mohamed Omar Saleh — GIS, geospatial automation, remote sensing and geomatics."
         }
       }
     },
@@ -101,7 +101,7 @@
         },
         "hero": {
           "eyebrow": "الملف المهني",
-          "name": "محمد عمر",
+          "name": "محمد عمر صالح",
           "headline": "قيادة المشاريع والحلول الجغرافية المكانية",
           "specializations": "نظم المعلومات الجغرافية · الأتمتة الجغرافية المكانية · الاستشعار عن بعد · الجيوماتكس",
           "cta": "استعرض أعمالي"
@@ -153,7 +153,7 @@
           "skip": "انتقل إلى المحتوى",
           "empty": "لا يوجد محتوى منشور حتى الآن.",
           "conceptualPreview": "تصور توضيحي",
-          "ownership": "محمد عمر — جميع الحقوق محفوظة",
+          "ownership": "محمد عمر صالح — جميع الحقوق محفوظة",
           "historicalAggregate": "إجمالي تاريخي وفق إفادة صاحب الملف المهني",
           "launchApplication": "تجربة التطبيق مباشرةً",
           "organizations": "جهات العمل"
@@ -166,8 +166,8 @@
           "architecture": "المعمارية التشغيلية"
         },
         "meta": {
-          "title": "محمد عمر | الملف المهني الجغرافي المكاني",
-          "description": "الملف المهني لمحمد عمر — نظم المعلومات الجغرافية والأتمتة المكانية والاستشعار عن بعد والجيوماتكس."
+          "title": "محمد عمر صالح | الملف المهني الجغرافي المكاني",
+          "description": "الملف المهني لمحمد عمر صالح — نظم المعلومات الجغرافية والأتمتة المكانية والاستشعار عن بعد والجيوماتكس."
         },
         "expertise": {
           "gis": {
