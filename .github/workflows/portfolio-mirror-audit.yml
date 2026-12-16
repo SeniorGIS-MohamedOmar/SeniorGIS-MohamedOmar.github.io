@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: d58200848599196a7aa572d43bdd87b85fddf85c
+          ref: b6baa52b7aae9f172ca217545a1c73f945680200
       - name: Verify both public sites against official release bytes
         run: |
           python3 - <<'PY'
@@ -48,4 +48,53 @@ jobs:
               subset=[r for r in results if r["site"]==root]
               print("MIRROR SUMMARY",root,sum(r["match"] for r in subset),"/",len(subset),flush=True)
           assert all(r["match"] for r in results),"Published files are not yet byte-identical to the official release."
+          PY
+
+  identity-layout:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b6baa52b7aae9f172ca217545a1c73f945680200
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Verify identity and responsive heading
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from threading import Thread
+          from playwright.sync_api import sync_playwright, expect
+          assert hashlib.sha256(Path('assets/cv.pdf').read_bytes()).hexdigest() == 'b09de6ce8157df0b8d0c7f051a208a3c6ca8d400b4e5b17b0f3fb39e79606baf'
+          server = ThreadingHTTPServer(('127.0.0.1', 0), SimpleHTTPRequestHandler)
+          Thread(target=server.serve_forever, daemon=True).start()
+          count=0
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for width,height in [(1440,900),(1024,768),(851,800),(768,1024),(390,844),(320,720)]:
+                  page=browser.new_page(viewport={'width':width,'height':height},reduced_motion='reduce')
+                  page.route('https://**/*',lambda route:route.abort())
+                  errors=[]
+                  page.on('pageerror',lambda err:errors.append(str(err)))
+                  page.goto(f'http://127.0.0.1:{server.server_port}/',wait_until='networkidle')
+                  for lang,name in [('en','MOHAMED OMAR SALEH'),('ar','محمد عمر صالح')]:
+                      if lang=='ar': page.locator('[data-locale="ar"]').click()
+                      expect(page.locator('#hero-name')).to_have_text(name)
+                      expect(page.locator('#contact a[href="https://www.linkedin.com/in/mohamed-omar-saleh-b26521284/"]')).to_have_count(1)
+                      expect(page.locator('#contact a[href="mailto:ceo.mohamedomar@gmail.com"]')).to_have_count(1)
+                      assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                      assert page.locator('#hero-name').evaluate('(h)=>{const r=document.createRange();r.selectNodeContents(h);const t=r.getBoundingClientRect(),b=h.getBoundingClientRect();return t.left>=b.left-1 && t.right<=b.right+1 && t.top>=b.top-1 && t.bottom<=b.bottom+1}')
+                      assert not errors, errors
+                      print('IDENTITY LAYOUT PASS',width,lang,flush=True)
+                      count+=1
+                  page.close()
+              browser.close()
+          print('IDENTITY LAYOUT SUMMARY',count,'/ 12',flush=True)
           PY
