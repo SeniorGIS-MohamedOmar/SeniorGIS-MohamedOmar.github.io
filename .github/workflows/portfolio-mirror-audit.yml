@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 28334e8483aa17cce14095566924e909b4113576
+          ref: d58200848599196a7aa572d43bdd87b85fddf85c
       - name: Verify both public sites against official release bytes
         run: |
           python3 - <<'PY'
