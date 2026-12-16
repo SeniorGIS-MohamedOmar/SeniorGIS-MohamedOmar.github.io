@@ -98,3 +98,47 @@ jobs:
               browser.close()
           print('IDENTITY LAYOUT SUMMARY',count,'/ 12',flush=True)
           PY
+
+  prepare-cv-link:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b6baa52b7aae9f172ca217545a1c73f945680200
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install PyMuPDF==1.26.7 Pillow
+      - name: Prepare and verify incremental PDF edit
+        run: |
+          python - <<'PY'
+          import fitz, pathlib, shutil, hashlib, base64
+          from PIL import Image, ImageChops
+          old=pathlib.Path('assets/cv.pdf'); new=pathlib.Path('/tmp/updated-cv.pdf'); shutil.copyfile(old,new)
+          d=fitz.open(new); font=fitz.Font(fontbuffer=d.extract_font(9)[3])
+          url='linkedin.com/in/mohamedomarsaleh'; width=font.text_length(url,fontsize=10.56); shift=(218.3174-width)/2
+          s=d.xref_stream(4)
+          for a,b in [('linkedin.com/in/mohamed-omar-saleh-b26521284',url),('100.6262',f'{100.6262+shift:.4f}'),('318.9437',f'{318.9437-shift:.4f}'),('328.5744',f'{328.5744-shift:.4f}'),('494.6938',f'{494.6938-shift:.4f}'),('218.3174',f'{width:.4f}')]:
+              assert a.encode() in s,a; s=s.replace(a.encode(),b.encode())
+          d.update_stream(4,s)
+          for x,coords in [(13,[98.6262+shift,706.79,320.9437-shift,721.61]),(14,[326.5744-shift,706.79,496.6938-shift,721.61])]:
+              d.xref_set_key(x,'Rect','['+' '.join(f'{n:.4f}' for n in coords)+']')
+          d.xref_set_key(13,'A/URI','(https://www.linkedin.com/in/mohamedomarsaleh/)')
+          d.saveIncr(); d.close()
+          a=old.read_bytes(); b=new.read_bytes()
+          assert b.startswith(a) and len(a)%3==0
+          assert hashlib.sha1(b'blob '+str(len(a)).encode()+b'\0'+a).hexdigest()=='33cbdafc44688c4368a007f8475e2852f1f45bea'
+          with fitz.open(old) as x, fitz.open(new) as y:
+              assert len(x)==len(y)==3
+              assert y[0].get_text()==x[0].get_text().replace('linkedin.com/in/mohamed-omar-saleh-b26521284',url)
+              assert y[0].get_links()[0]['uri']=='https://www.linkedin.com/in/mohamedomarsaleh/'
+              for i in range(3):
+                  pa=x[i].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False); pb=y[i].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False)
+                  box=ImageChops.difference(Image.frombytes('RGB',(pa.width,pa.height),pa.samples),Image.frombytes('RGB',(pb.width,pb.height),pb.samples)).getbbox()
+                  assert (box is None if i else box is not None and box[1]>=240 and box[3]<=275),box
+                  print('CV PAGE DIFF',i+1,box)
+          print('CV_BLOB_SHA='+hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest())
+          print('CV_SHA256='+hashlib.sha256(b).hexdigest())
+          print('CV_DELTA='+base64.b64encode(b[len(a):]).decode())
+          PY
