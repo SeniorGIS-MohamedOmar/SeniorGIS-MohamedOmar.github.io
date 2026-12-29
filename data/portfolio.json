@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "release": {
-    "version": "2.0.0",
-    "publishedAt": "2026-12-14"
+    "version": "2.1.0",
+    "publishedAt": "2026-12-29"
   },
   "profile": {
     "displayName": "MOHAMED OMAR SALEH",
@@ -54,8 +54,6 @@
       "publicApproved": true,
       "title": "Bachelor of Arts in Geography (Surveying & Cartography Division)",
       "institution": "Assiut University",
-      "start": "2003-09",
-      "end": "2007-07",
       "translations": {
         "ar": {
           "title": "ليسانس الآداب في الجغرافيا (شعبة المساحة والخرائط)",
@@ -82,7 +80,6 @@
       "publicApproved": true,
       "title": "Surveying Equipment Technical Training",
       "institution": "Egyptian General Survey Authority",
-      "year": "2008",
       "translations": {
         "ar": {
           "title": "التدريب الفني على أجهزة المساحة",
@@ -95,7 +92,6 @@
       "publicApproved": true,
       "title": "Engineering Software Course",
       "institution": "Egyptian General Survey Authority",
-      "year": "2008",
       "translations": {
         "ar": {
           "title": "دورة البرامج الهندسية",
@@ -251,27 +247,6 @@
           "details": "تنفيذ الرفع المساحي الميداني وتخطيط مسارات الطرق الإقليمية، ورسم خرائط شبكات المياه والصرف وتصريف السيول والمرافق في رفحاء والطرق الداخلية. دعم التخطيط المكاني لمكافحة الفيضانات وتصريف مياه الأمطار في لينة، وتحويل القياسات الميدانية إلى بيانات مدققة لتنفيذ البنية التحتية."
         }
       }
-    },
-    {
-      "id": "al-fahad",
-      "publicApproved": true,
-      "employer": "Al-Fahad Trading, Industry & Contracting Co.",
-      "role": "Land Surveyor",
-      "start": "2008-08",
-      "end": "2010-08",
-      "countryCodes": [
-        "SA"
-      ],
-      "sectorIds": [],
-      "location": "Al-Qassim",
-      "details": "Survey water infrastructure and pipeline routes, prepare topographic and contour maps, calculate quantities and deliver engineering maps and technical documentation.",
-      "translations": {
-        "ar": {
-          "role": "مسّاح أراضٍ",
-          "location": "القصيم",
-          "details": "الأعمال المساحية لمشاريع البنية التحتية للمياه وخطوط الأنابيب، والرفع الطبوغرافي والخرائط الكنتورية وحساب الكميات والتوثيق الهندسي."
-        }
-      }
     }
   ],
   "expertise": [
@@ -284,17 +259,13 @@
         "Spatial Analysis",
         "Spatial Modeling",
         "Cartography",
-        "Network Analysis",
         "Web GIS",
-        "Raster & Vector Analysis"
+        "Raster & Vector Analysis",
+        "Interactive 2D & 3D Web Mapping"
       ],
       "tools": [
         "ArcGIS Pro",
         "QGIS",
-        "ArcGIS Online",
-        "Global Mapper",
-        "Google Earth Pro",
-        "Surfer",
         "ArcGIS Enterprise",
         "Cesium"
       ]
@@ -307,23 +278,17 @@
         "GIS Programming",
         "Workflow Automation",
         "Application Development",
-        "QGIS Plugin Development",
-        "API Integration",
         "Geospatial ETL",
         "Automated QA/QC",
         "Data Processing",
-        "System Integration"
+        "System Integration",
+        "CAD-to-GIS Migration",
+        "Spatial Data Pipelines"
       ],
       "tools": [
         "Python",
-        "PyQGIS",
-        "ArcPy",
         "GeoPandas",
-        "Pandas",
-        "GDAL / OGR",
         "SQL",
-        "Matplotlib",
-        "Git & GitHub",
         "AWS"
       ]
     },
@@ -333,30 +298,19 @@
       "summary": "Satellite imagery processing, Earth observation and environmental monitoring for spatial analysis and evidence-based decision-making.",
       "skills": [
         "Earth Observation",
-        "Multispectral Analysis",
         "Satellite Imagery Processing",
-        "Spectral Analysis",
-        "SAR",
         "NDVI & NDRE",
         "Change Detection",
-        "Time-Series Analysis",
         "Land Use & Land Cover",
         "Vegetation Monitoring",
         "Ecosystem Monitoring",
         "Environmental Analysis",
-        "SAR–Optical Fusion",
-        "SDG 15.3.1",
-        "IUCN Ecosystem Typology",
-        "Dynamic World",
-        "CORINE Classification"
+        "Time-Series Analysis"
       ],
       "tools": [
         "Google Earth Engine",
-        "ESA SNAP",
         "Copernicus",
-        "Sentinel-1",
         "Sentinel-2",
-        "Landsat",
         "FERM",
         "SEPAL / Open Foris",
         "ArcGIS Pro",
@@ -369,30 +323,23 @@
       "summary": "Precision surveying, geodetic positioning, UAV mapping, photogrammetry and 3D spatial data acquisition.",
       "skills": [
         "Geodetic Surveying",
-        "Topographic Surveying",
         "Cadastral Surveying",
         "Engineering Surveying",
         "GNSS / GPS",
-        "RTK / PPK",
         "UAV Mapping",
         "Photogrammetry",
         "Point Cloud Processing",
         "3D Reconstruction",
-        "Coordinate Transformation",
         "Geodetic Control Networks",
         "Spatial Accuracy Assessment",
         "DSM / DTM",
-        "Orthomosaic Generation"
+        "Orthomosaic Generation",
+        "Ehkam Dossiers",
+        "Parcel Boundary Delimitation",
+        "Earthwork (Cut-and-Fill) Calculations"
       ],
       "tools": [
-        "AutoCAD",
-        "Civil 3D",
-        "Pix4D",
         "Agisoft Metashape",
-        "CloudCompare",
-        "Total Station",
-        "GNSS Receivers",
-        "Digital Level",
         "UAV / Drones"
       ]
     },
@@ -405,7 +352,6 @@
         "Geospatial Data Architecture",
         "Data Modeling",
         "Data Governance",
-        "Data Dictionaries",
         "Data Integration",
         "QA/QC",
         "Topology Validation",
@@ -413,18 +359,17 @@
         "Data Standardization",
         "Data Integrity",
         "Audit & Traceability",
-        "Data Interoperability"
+        "Data Interoperability",
+        "CRS QA/QC",
+        "Metadata / ISO Alignment"
       ],
       "tools": [
         "PostgreSQL",
         "PostGIS",
         "SQL",
         "Spatial SQL",
-        "GeoPackage",
-        "Esri Geodatabase",
         "ArcGIS Pro",
         "QGIS",
-        "GDAL / OGR",
         "ArcGIS Enterprise",
         "LoRaWAN",
         "InfluxDB"
@@ -440,20 +385,17 @@
         "AI-Assisted Spatial Analysis",
         "AI-Ready Geospatial Datasets",
         "Digital Twin Technologies",
-        "BIM–GIS Integration",
         "3D Spatial Technologies",
         "Intelligent Data Processing",
         "Digital Systems Integration",
-        "Rapid Mapping & Damage Assessment",
-        "Geospatial Annotation"
+        "IoT / Telemetry Linkage",
+        "GeoAI Rapid Mapping"
       ],
       "tools": [
         "Python",
-        "AI APIs",
         "ArcGIS Pro",
         "QGIS",
         "Google Earth Engine",
-        "Git & GitHub",
         "PyTorch",
         "TensorFlow",
         "GeoPandas",
@@ -467,14 +409,10 @@
       "summary": "GIS-based asset management, infrastructure mapping, network analysis and operational monitoring.",
       "skills": [
         "GIS-Based Asset Management",
-        "Asset Inventory",
-        "Asset Identification",
         "Asset Data Modeling",
         "Infrastructure Mapping",
         "Utility Network Mapping",
         "Irrigation Network Analysis",
-        "Asset Lifecycle Management",
-        "Maintenance Planning",
         "Operational Monitoring",
         "Asset Data Integration",
         "Technical Documentation"
@@ -484,9 +422,6 @@
         "QGIS",
         "PostgreSQL",
         "PostGIS",
-        "ArcGIS Field Maps",
-        "Survey123",
-        "ArcGIS Dashboards",
         "Python"
       ]
     },
@@ -495,13 +430,9 @@
       "title": "Project Leadership",
       "summary": "Leading multidisciplinary geospatial projects, coordinating technical teams and supporting strategic planning and operational excellence.",
       "skills": [
-        "Project Management",
         "Technical Leadership",
-        "Strategic Planning",
-        "Team Management",
         "Project Coordination",
         "Operational Management",
-        "Stakeholder Coordination",
         "Quality Management",
         "International Collaboration",
         "Technical Reporting",
@@ -722,18 +653,7 @@
       "projectId": null
     }
   ],
-  "beneficiaryAggregates": [
-    {
-      "id": "historical-land-services",
-      "kind": "beneficiaries",
-      "lowerBound": 2000,
-      "qualifier": "plus",
-      "evidence": "owner-attested historical aggregate",
-      "publicApproved": true,
-      "coverageId": "historical-land-services",
-      "countingMode": "exclusive-aggregate"
-    }
-  ],
+  "beneficiaryAggregates": [],
   "contact": {
     "email": "ceo.mohamedsaleh@gmail.com",
     "phone": "+966 500 354 730",
