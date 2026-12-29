@@ -168,7 +168,7 @@
       "id": "jazzar-consult",
       "publicApproved": true,
       "employer": "Abdelrahman Abdullatif Jazzar Engineering Consultancy (Jazzar Consult)",
-      "role": "Remote Sensing Specialist",
+      "role": "Geospatial & Remote Sensing Specialist",
       "start": "2021-02-01",
       "end": "2022-12-31",
       "countryCodes": [
@@ -179,7 +179,7 @@
       "details": "Supported geospatial consultancy, GIS and remote-sensing deliverables aligned with large-scale urban, aviation and municipal initiatives. Contributed to utility GIS databases, water and wastewater networks, smart surveying and panoramic corridor documentation, including tunnel alignment concepts, and QA/QC standards. Coordinated multi-source spatial datasets and technical documentation with multidisciplinary teams.",
       "translations": {
         "ar": {
-          "role": "أخصائي الاستشعار عن بُعد",
+          "role": "أخصائي المعلومات الجغرافية المكانية والاستشعار عن بُعد",
           "location": "الرياض",
           "details": "دعم أعمال الاستشارات الجغرافية المكانية ونظم المعلومات الجغرافية والاستشعار عن بُعد لمبادرات حضرية ومشاريع طيران وبلديات واسعة النطاق. المساهمة في قواعد بيانات شبكات المياه والصرف الصحي والمساحة الذكية والتوثيق البانورامي للممرات، بما يشمل مفاهيم مسارات الأنفاق ومعايير ضمان الجودة وضبطها. تنسيق البيانات المكانية متعددة المصادر والتوثيق الفني مع الفرق متعددة التخصصات."
         }
