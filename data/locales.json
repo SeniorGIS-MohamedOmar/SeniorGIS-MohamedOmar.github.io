@@ -180,7 +180,8 @@
               "Cartography": "علم الخرائط",
               "Network Analysis": "تحليل الشبكات",
               "Web GIS": "نظم المعلومات الجغرافية عبر الويب",
-              "Raster & Vector Analysis": "تحليل البيانات النقطية والمتجهة"
+              "Raster & Vector Analysis": "تحليل البيانات النقطية والمتجهة",
+              "Interactive 2D & 3D Web Mapping": "خرائط ويب تفاعلية ثنائية وثلاثية الأبعاد"
             }
           },
           "automation": {
@@ -195,7 +196,9 @@
               "Geospatial ETL": "استخراج وتحويل وتحميل البيانات المكانية",
               "Automated QA/QC": "أتمتة ضمان الجودة وضبطها",
               "Data Processing": "معالجة البيانات",
-              "System Integration": "تكامل الأنظمة"
+              "System Integration": "تكامل الأنظمة",
+              "CAD-to-GIS Migration": "ترحيل بيانات CAD إلى GIS",
+              "Spatial Data Pipelines": "مسارات معالجة البيانات المكانية"
             }
           },
           "remote-sensing": {
@@ -239,7 +242,10 @@
               "Geodetic Control Networks": "شبكات التحكم الجيوديسي",
               "Spatial Accuracy Assessment": "تقييم الدقة المكانية",
               "DSM / DTM": "نماذج السطح والتضاريس الرقمية DSM / DTM",
-              "Orthomosaic Generation": "إنتاج الصور المصححة هندسيًا المجمعة"
+              "Orthomosaic Generation": "إنتاج الصور المصححة هندسيًا المجمعة",
+              "Ehkam Dossiers": "ملفات إحكام العقارية",
+              "Parcel Boundary Delimitation": "تحديد حدود القطع العقارية",
+              "Earthwork (Cut-and-Fill) Calculations": "حسابات الحفر والردم"
             }
           },
           "data": {
@@ -258,7 +264,9 @@
               "Data Standardization": "توحيد معايير البيانات",
               "Data Integrity": "سلامة البيانات",
               "Audit & Traceability": "التدقيق وقابلية التتبع",
-              "Data Interoperability": "التشغيل البيني للبيانات"
+              "Data Interoperability": "التشغيل البيني للبيانات",
+              "CRS QA/QC": "ضمان جودة الأنظمة المرجعية الإحداثية",
+              "Metadata / ISO Alignment": "مواءمة البيانات الوصفية مع ISO"
             }
           },
           "geoai": {
@@ -275,7 +283,9 @@
               "Intelligent Data Processing": "المعالجة الذكية للبيانات",
               "Digital Systems Integration": "تكامل الأنظمة الرقمية",
               "Rapid Mapping & Damage Assessment": "إنتاج الخرائط السريع وتقييم الأضرار",
-              "Geospatial Annotation": "وسم البيانات الجغرافية المكانية"
+              "Geospatial Annotation": "وسم البيانات الجغرافية المكانية",
+              "IoT / Telemetry Linkage": "ربط إنترنت الأشياء والقياسات عن بعد",
+              "GeoAI Rapid Mapping": "إنتاج الخرائط السريع بالذكاء الاصطناعي الجغرافي"
             }
           },
           "assets": {
