@@ -26,7 +26,9 @@
     "gis",
     "automation",
     "remote-sensing",
-    "geomatics"
+    "geomatics",
+    "geoai",
+    "assets"
   ],
   "countries": [
     {
@@ -107,20 +109,20 @@
       "id": "gulf-skylines",
       "publicApproved": true,
       "employer": "Gulf Skylines for Contracting Company",
-      "role": "GIS, Surveying & UAV Manager",
-      "start": "2025-12",
+      "role": "Senior GIS & Remote Sensing Specialist",
+      "start": "2025-01-01",
       "end": null,
       "countryCodes": [
         "SA"
       ],
       "sectorIds": [],
-      "location": "NEOM",
-      "details": "Manage GIS, surveying and geospatial data for the natural reserve, supporting vegetation and environmental monitoring, irrigation and operational asset management. Lead spatial database restructuring, data governance, geospatial automation, quality assurance and technical reporting.",
+      "location": "NEOM Nature Reserve",
+      "details": "Manage GIS, surveying and geospatial data for reserve operations across 21.5 million m² (Phases 1 and 2) and 5 million plants, supporting vegetation and environmental monitoring, irrigation and asset management. Delivered interactive 2D/3D geospatial maps. Architected and contributed to ORBISYNT PLATFORM, lead PHYVENA development and ongoing model training, and developed and applied MQSIO field workflows serving 60 users. Lead spatial database restructuring, data governance, automation, QA/QC and technical reporting.",
       "translations": {
         "ar": {
-          "role": "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار",
-          "location": "نيوم",
-          "details": "قيادة أعمال نظم المعلومات الجغرافية والمساحة، والرصد البيئي والغطاء النباتي، وإدارة قواعد البيانات المكانية والأصول وشبكات الري، وحوكمة البيانات والأتمتة المكانية وضمان الجودة وإعداد التقارير الفنية."
+          "role": "أخصائي أول لنظم المعلومات الجغرافية والاستشعار عن بُعد",
+          "location": "محمية نيوم الطبيعية",
+          "details": "إدارة نظم المعلومات الجغرافية والمساحة والبيانات المكانية لعمليات المحمية بمساحة 21.5 مليون م² (المرحلتان الأولى والثانية) و5 ملايين نبات، ودعم الرصد البيئي والنباتي والري وإدارة الأصول. تنفيذ خرائط مكانية تفاعلية ثنائية وثلاثية الأبعاد، والمساهمة في معمارية ORBISYNT PLATFORM، وقيادة تطوير PHYVENA وتدريب نماذجه المستمر، وتطوير وتطبيق مسارات MQSIO للتوثيق الميداني لخدمة 60 مستخدمًا. قيادة إعادة هيكلة قواعد البيانات والحوكمة والأتمتة وضمان الجودة والتقارير الفنية."
         }
       }
     },
@@ -129,19 +131,19 @@
       "publicApproved": true,
       "employer": "4 Earth Intelligence (4EI)",
       "role": "Senior GIS & Remote Sensing Specialist",
-      "start": "2024-01",
-      "end": "2024-12",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
       "countryCodes": [
         "AE"
       ],
       "sectorIds": [],
       "location": "",
-      "details": "Geospatial intelligence and GIS analysis, satellite imagery processing, land use and land cover mapping, spatial data integration and quality assurance. Coordinate international geospatial projects with multidisciplinary teams.",
+      "details": "Contributed as a team member to terrestrial habitat baseline mapping and commercial satellite imagery analysis (September 2024 baseline). Built and validated Habitat Classification vector polygon layers (hab_code schema, EPSG:3857) published via ArcGIS Feature Service to support environmental impact assessment, land-use planning and biodiversity baselines. Executed geospatial QA/QC and ecological baseline documentation.",
       "translations": {
         "ar": {
           "role": "أخصائي أول لنظم المعلومات الجغرافية والاستشعار عن بُعد",
           "location": "",
-          "details": "التحليل والاستخبارات الجغرافية المكانية، ومعالجة صور الأقمار الصناعية، وتصنيف استخدامات الأراضي والغطاء الأرضي، وتكامل البيانات وضمان جودتها والتنسيق الفني للمشاريع الدولية."
+          "details": "المساهمة ضمن فريق عمل في خرائط خط الأساس للموائل البرية وتحليل صور الأقمار الصناعية التجارية (سبتمبر 2024). بناء وتدقيق طبقات مضلعات تصنيف الموائل باستخدام مخطط hab_code ونظام EPSG:3857، ونشرها عبر ArcGIS Feature Service لدعم تقييم الأثر البيئي وتخطيط استخدامات الأراضي وخطوط أساس التنوع البيولوجي. تنفيذ ضمان الجودة وضبطها وتوثيق خط الأساس البيئي."
         }
       }
     },
@@ -150,19 +152,40 @@
       "publicApproved": true,
       "employer": "Tanzania GIS & ICT Solutions (TANGIS) Limited",
       "role": "Senior GIS & Remote Sensing Specialist",
-      "start": "2023-01",
-      "end": "2023-12",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
       "countryCodes": [
         "TZ"
       ],
       "sectorIds": [],
       "location": "",
-      "details": "Environmental and agricultural monitoring, natural resource analysis, vegetation assessment and land cover change detection. Integrate satellite imagery, UAV data and field observations, and document water resources and infrastructure.",
+      "details": "Contributed to national land information system initiatives: spatial database architecture, AI-assisted parcel boundary extraction and classification (94% reported accuracy), Web GIS, legacy migration and training across a 940,000+ parcel / 200+ office program. Contributed to city digital twin workflows (2,669 km², 120,000+ LOD2 buildings, 340 IoT sensors), integrating photogrammetry, infrastructure telemetry, urban growth and flood-risk simulation, and executive dashboards. Applied ArcGIS Enterprise, PostgreSQL/PostGIS, Python, TensorFlow, GeoPandas, Sentinel-2, AWS, Agisoft Metashape, CityGML, Cesium, LoRaWAN and InfluxDB.",
       "translations": {
         "ar": {
           "role": "أخصائي أول لنظم المعلومات الجغرافية والاستشعار عن بُعد",
           "location": "",
-          "details": "الرصد البيئي والزراعي، وتحليل الموارد الطبيعية والغطاء النباتي وتغيرات الغطاء الأرضي، والتصوير الجوي، وتكامل البيانات المكانية وتوثيق البنية التحتية والموارد المائية."
+          "details": "المساهمة في مبادرات نظام المعلومات الوطني للأراضي: معمارية قواعد البيانات المكانية، واستخراج وتصنيف حدود القطع بمساعدة الذكاء الاصطناعي (دقة مُبلغ عنها 94%)، وWeb GIS وترحيل الأنظمة القديمة والتدريب ضمن برنامج يشمل أكثر من 940 ألف قطعة و200 مكتب. المساهمة في مسارات التوأم الرقمي لمدينة بمساحة 2,669 كم² وأكثر من 120 ألف مبنى LOD2 و340 مستشعرًا، بدمج التصوير المساحي وربط البنية التحتية والقياسات ومحاكاة النمو الحضري ومخاطر الفيضانات ولوحات المتابعة. استخدام ArcGIS Enterprise وPostgreSQL/PostGIS وPython وTensorFlow وGeoPandas وSentinel-2 وAWS وAgisoft Metashape وCityGML وCesium وLoRaWAN وInfluxDB."
+        }
+      }
+    },
+    {
+      "id": "jazzar-consult",
+      "publicApproved": true,
+      "employer": "Abdelrahman Abdullatif Jazzar Engineering Consultancy (Jazzar Consult)",
+      "role": "Remote Sensing Specialist",
+      "start": "2021-02-01",
+      "end": "2022-12-31",
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "location": "Riyadh",
+      "details": "Supported geospatial consultancy, GIS and remote-sensing deliverables aligned with large-scale urban, aviation and municipal initiatives. Contributed to utility GIS databases, water and wastewater networks, smart surveying and panoramic corridor documentation, including tunnel alignment concepts, and QA/QC standards. Coordinated multi-source spatial datasets and technical documentation with multidisciplinary teams.",
+      "translations": {
+        "ar": {
+          "role": "أخصائي الاستشعار عن بُعد",
+          "location": "الرياض",
+          "details": "دعم أعمال الاستشارات الجغرافية المكانية ونظم المعلومات الجغرافية والاستشعار عن بُعد لمبادرات حضرية ومشاريع طيران وبلديات واسعة النطاق. المساهمة في قواعد بيانات شبكات المياه والصرف الصحي والمساحة الذكية والتوثيق البانورامي للممرات، بما يشمل مفاهيم مسارات الأنفاق ومعايير ضمان الجودة وضبطها. تنسيق البيانات المكانية متعددة المصادر والتوثيق الفني مع الفرق متعددة التخصصات."
         }
       }
     },
@@ -170,20 +193,20 @@
       "id": "moeed-shaker",
       "publicApproved": true,
       "employer": "Moeed Shaker Engineering Office",
-      "role": "GIS, Surveying & UAV Manager",
-      "start": "2019-01",
-      "end": "2022-08",
+      "role": "Geospatial & Cadastral Lead",
+      "start": "2014-11-01",
+      "end": "2020-10-31",
       "countryCodes": [
         "SA"
       ],
       "sectorIds": [],
       "location": "Asir Region",
-      "details": "Lead municipal GIS and surveying, cadastral mapping, urban planning data, road network re-planning and geodetic control. Integrate survey, CAD, GIS and aerial imagery and standardize spatial reference systems.",
+      "details": "Led cadastral GIS datasets, urban planning, parcel boundaries and geodetic control across Asir. Engineered and QC’d 3,700+ private-sector Ehkam dossiers for individual landowners. Directed GIS and surveying for road re-planning and cut-and-fill calculations. Executed cadastral surveys and urban plans for 10 neighborhoods in Muhayil Asir; maintained geodetic link points and spatial reference networks using selective UAV/aerial imagery workflows.",
       "translations": {
         "ar": {
-          "role": "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار",
+          "role": "قائد الأعمال الجغرافية المكانية والمساحة العقارية",
           "location": "منطقة عسير",
-          "details": "إدارة أعمال المساحة ونظم المعلومات الجغرافية للبلديات والمحافظات، والتخطيط الحضري وحصر الأراضي، وإعادة تخطيط شبكات الطرق وإدارة شبكات التحكم الجيوديسي وتوحيد الأنظمة الإحداثية."
+          "details": "قيادة بيانات GIS العقارية والتخطيط الحضري وحدود القطع والتحكم الجيوديسي بمنطقة عسير. إعداد ومراجعة أكثر من 3,700 ملف عقاري خاص عبر إحكام للأفراد، وقيادة الأعمال المكانية والمساحية لإعادة تخطيط الطرق وحسابات الحفر والردم. تنفيذ المساحة العقارية والتخطيط الحضري لعشرة أحياء في محايل عسير، وصيانة نقاط الربط الجيوديسي والشبكات المرجعية بدعم من التصوير الجوي والطائرات دون طيار."
         }
       }
     },
@@ -191,20 +214,20 @@
       "id": "saudi-turkish",
       "publicApproved": true,
       "employer": "Saudi Turkish Company",
-      "role": "GIS, Surveying & UAV Manager",
-      "start": "2016-11",
-      "end": "2018-11",
+      "role": "GIS Specialist",
+      "start": "2011-11-01",
+      "end": "2014-04-30",
       "countryCodes": [
         "SA"
       ],
       "sectorIds": [],
       "location": "Riyadh",
-      "details": "Lead GIS, surveying and data integration for the Riyadh City Tourism Guide. Develop spatial databases, analyze proximity and accessibility, produce maps and maintain spatial data quality.",
+      "details": "Initiated spatial database architecture, GIS layer modeling and remote sensing workflows for a city tourist guide project, transitioning from traditional surveying into geospatial systems. Consolidated survey control, GPS, imagery, CAD and tabular records using QA/QC, topology and attribute validation. Produced standardized spatial layers, metadata and cartographic deliverables.",
       "translations": {
         "ar": {
-          "role": "مدير نظم المعلومات الجغرافية والمساحة والطائرات دون طيار",
+          "role": "أخصائي نظم المعلومات الجغرافية",
           "location": "الرياض",
-          "details": "قيادة أعمال نظم المعلومات الجغرافية والمساحة لمشروع الدليل السياحي لمدينة الرياض، وبناء قواعد البيانات المكانية، وتحليل الوصول والقرب المكاني، وإنتاج الخرائط وضمان جودة البيانات."
+          "details": "بدء تصميم معمارية قواعد البيانات المكانية ونمذجة طبقات GIS ومسارات الاستشعار عن بُعد لمشروع دليل سياحي حضري، والانتقال من المساحة التقليدية إلى الأنظمة المكانية. دمج التحكم المساحي والإحداثيات والصور وCAD والبيانات الجدولية مع ضمان الجودة والتحقق الطوبولوجي والوصفي. إنتاج طبقات مكانية معيارية وبيانات وصفية ومخرجات خرائطية."
         }
       }
     },
@@ -213,19 +236,19 @@
       "publicApproved": true,
       "employer": "Wahaq Al-Otaibi Foundation for Roads & Bridges",
       "role": "Land Surveyor",
-      "start": "2011-08",
-      "end": "2015-08",
+      "start": "2008-08-26",
+      "end": "2011-08-26",
       "countryCodes": [
         "SA"
       ],
       "sectorIds": [],
       "location": "Rafha",
-      "details": "Conduct surveying for road and water infrastructure, wastewater and stormwater drainage networks. Prepare maps, engineering documentation and spatial data to support infrastructure planning and delivery.",
+      "details": "Executed field surveys and alignment mapping for regional highway corridors; mapped water supply, sewerage, drainage and utility networks in Rafha and internal road layouts. Supported flood-control and stormwater spatial planning in Linah, converting field measurements into verified datasets for infrastructure execution.",
       "translations": {
         "ar": {
           "role": "مسّاح أراضٍ",
           "location": "رفحاء",
-          "details": "الأعمال المساحية لمشاريع الطرق والمياه والصرف وشبكات تصريف السيول، وإعداد الخرائط والمخططات والتوثيق الهندسي ودعم تخطيط وتنفيذ البنية التحتية."
+          "details": "تنفيذ الرفع المساحي الميداني وتخطيط مسارات الطرق الإقليمية، ورسم خرائط شبكات المياه والصرف وتصريف السيول والمرافق في رفحاء والطرق الداخلية. دعم التخطيط المكاني لمكافحة الفيضانات وتصريف مياه الأمطار في لينة، وتحويل القياسات الميدانية إلى بيانات مدققة لتنفيذ البنية التحتية."
         }
       }
     },
@@ -271,7 +294,9 @@
         "ArcGIS Online",
         "Global Mapper",
         "Google Earth Pro",
-        "Surfer"
+        "Surfer",
+        "ArcGIS Enterprise",
+        "Cesium"
       ]
     },
     {
@@ -298,7 +323,8 @@
         "GDAL / OGR",
         "SQL",
         "Matplotlib",
-        "Git & GitHub"
+        "Git & GitHub",
+        "AWS"
       ]
     },
     {
@@ -398,7 +424,10 @@
         "Esri Geodatabase",
         "ArcGIS Pro",
         "QGIS",
-        "GDAL / OGR"
+        "GDAL / OGR",
+        "ArcGIS Enterprise",
+        "LoRaWAN",
+        "InfluxDB"
       ]
     },
     {
@@ -424,7 +453,12 @@
         "ArcGIS Pro",
         "QGIS",
         "Google Earth Engine",
-        "Git & GitHub"
+        "Git & GitHub",
+        "PyTorch",
+        "TensorFlow",
+        "GeoPandas",
+        "CityGML / LOD2",
+        "Cesium"
       ]
     },
     {
@@ -498,11 +532,94 @@
       "sections": {
         "objectives": "MQSIO is a cross-platform geospatial field documentation application designed to connect field observations, photographs, videos, geographic coordinates and inspection reports in a single operational workflow. It is designed for use on smartphones, tablets and computers through compatible browsers, including iOS, Android, Windows, macOS and Linux, without requiring a separate native application for each operating system.",
         "problem": "Conventional field documentation often separates photographs and videos from their geographic coordinates, asset identifiers, project information and capture dates. Manually collecting and reconciling this information can lead to inconsistent records, repeated data entry and delays in preparing inspection reports. Limited internet connectivity in remote field locations creates additional operational challenges.",
-        "value": "MQSIO is already used in active project fieldwork. It connects media with project, stage and asset information, capture date and time, WGS84 and UTM coordinates and available positioning accuracy. It supports location-stamped photographs, stamped video on compatible devices, structured record review, sequential asset identifiers, location sharing and offline documentation after initial setup. Export options include CSV and media ZIP packages and inspection reports in Excel and Word. The application reduces repetitive documentation tasks and supports organized, traceable field records. Camera, positioning, recording and sharing features depend on the device, browser and permissions.",
+        "value": "MQSIO is already used in active project fieldwork. It connects media with project, stage and asset information, capture date and time, WGS84 and UTM coordinates and available positioning accuracy. It supports location-stamped photographs, stamped video on compatible devices, structured record review, sequential asset identifiers, location sharing and offline documentation after initial setup. Export options include CSV and media ZIP packages and inspection reports in Excel and Word. The application reduces repetitive documentation tasks and supports organized, traceable field records. Camera, positioning, recording and sharing features depend on the device, browser and permissions. The updated CV reports use in field documentation workflows serving 60 users.",
         "userGuide": "Open MQSIO using Launch Live Application on a compatible device. Allow camera and location access, enter the project name, stage and asset identifier, then capture photographs or record video where supported. Review the saved media and associated information in Records, choose the required date or available records, and export the relevant media package or inspection report. Enter the preparer's name and job title when generating inspection reports. After initial online setup, supported field functions can operate offline. Export backups regularly.",
         "architecture": "The operational workflow begins with project, stage and asset identification, followed by camera and positioning inputs. Available coordinates, capture time and project information are associated with each media record; unavailable location information is explicitly identified rather than invented. Records and media are stored locally on the device, reviewed through the records interface, and organized into CSV and media packages or Excel and Word inspection reports. The application operates without mandatory account registration or media uploads, supports offline fieldwork after initial setup, and provides optional location sharing when connectivity and device support are available."
       },
       "liveUrl": "https://geocamera-chi.vercel.app/"
+    },
+    {
+      "id": "orbisynt",
+      "publicationStatus": "published",
+      "publicApproved": true,
+      "title": "ORBISYNT PLATFORM — Reserve Asset Management",
+      "specializationIds": [
+        "gis",
+        "assets",
+        "data"
+      ],
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "executionStart": null,
+      "executionEnd": null,
+      "publishedAt": null,
+      "modifiedAt": null,
+      "digitizedAt": null,
+      "preview": null,
+      "sections": {
+        "objectives": "Operational GIS-driven reserve asset management, with 14 spatial data layers, spatial systems and interactive 2D/3D maps.",
+        "problem": "Integrated reserve operations require coherent spatial and asset information to support decision-making.",
+        "value": "Supports live operational workflows and spatial asset visualization. Mohamed Omar Saleh architected and contributed to the platform.",
+        "userGuide": "Operational access is managed by the project team; no public demonstration link is supplied.",
+        "architecture": "The documented platform combines 14 spatial data layers, GIS systems and interactive 2D/3D maps with operational workflows."
+      }
+    },
+    {
+      "id": "phyvena",
+      "publicationStatus": "published",
+      "publicApproved": true,
+      "title": "PHYVENA — GeoAI Vegetation & UAV Analytics",
+      "specializationIds": [
+        "geoai",
+        "remote-sensing"
+      ],
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "executionStart": null,
+      "executionEnd": null,
+      "publishedAt": null,
+      "modifiedAt": null,
+      "digitizedAt": null,
+      "preview": null,
+      "sections": {
+        "objectives": "Deployed GeoAI platform for vegetation monitoring, UAV imagery analytics and automated recognition.",
+        "problem": "Vegetation assessment requires repeatable spatial analysis and interpretation of drone imagery.",
+        "value": "Supports vegetation assessment and spatial intelligence; model training and expansion are ongoing.",
+        "userGuide": "No public demonstration link is supplied; access is managed by the project team.",
+        "architecture": "Combines vegetation monitoring, UAV imagery analytics and automated recognition workflows; ongoing model training supports expansion."
+      }
+    },
+    {
+      "id": "reserve-mapping",
+      "publicationStatus": "published",
+      "publicApproved": true,
+      "title": "Interactive 2D & 3D Reserve Mapping",
+      "specializationIds": [
+        "gis",
+        "geoai",
+        "assets"
+      ],
+      "countryCodes": [
+        "SA"
+      ],
+      "sectorIds": [],
+      "executionStart": null,
+      "executionEnd": null,
+      "publishedAt": null,
+      "modifiedAt": null,
+      "digitizedAt": null,
+      "preview": null,
+      "sections": {
+        "objectives": "Operational multi-scale interactive mapping for reserve terrain and asset exploration.",
+        "problem": "Reserve operations require efficient contextual visualization of spatial features and terrain.",
+        "value": "Supports terrain inspection, asset visualization and spatial decision-making.",
+        "userGuide": "No public operational map link is supplied.",
+        "architecture": "Interactive multi-scale 2D/3D maps integrate spatial layers for terrain and asset visualization."
+      }
     }
   ],
   "insightCategories": [
@@ -618,11 +735,11 @@
     }
   ],
   "contact": {
-    "email": "ceo.mohamedomar@gmail.com",
+    "email": "ceo.mohamedsaleh@gmail.com",
     "phone": "+966 500 354 730",
     "linkedin": "https://www.linkedin.com/in/mohamedomarsaleh/",
     "github": "https://github.com/SeniorGIS-MohamedOmar",
-    "website": "https://seniorgis-portfolio.ceo-mohamedomar.workers.dev/"
+    "website": "https://seniorgis-mohamedomar.github.io/"
   },
   "policy": {
     "onlyDownload": "cv",
