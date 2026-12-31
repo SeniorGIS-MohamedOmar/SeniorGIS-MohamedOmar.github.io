@@ -9,6 +9,11 @@ A progressive web application for georeferenced field photography, video and ins
 
 [Explore the public project repository](https://github.com/SeniorGIS-MohamedOmar/geocamera.)
 
+### KAMILAYER — GIS Project to KMZ/KML
+An independently developed GIS export tool with a modular Python core, support for QGIS and ArcGIS Pro (Beta), symbology and media handling, and verification of exported content.
+
+[Official KAMILAYER repository and installation guide](https://github.com/SeniorGIS-MohamedOmar/kamilayer)
+
 ## Professional focus
 - GIS and spatial data management
 - Earth observation and vegetation assessment

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "release": {
-    "version": "2.1.0",
-    "publishedAt": "2026-12-29"
+    "version": "2.1.1",
+    "publishedAt": "2026-12-31"
   },
   "profile": {
     "displayName": "MOHAMED OMAR SALEH",
@@ -468,6 +468,33 @@
         "architecture": "The operational workflow begins with project, stage and asset identification, followed by camera and positioning inputs. Available coordinates, capture time and project information are associated with each media record; unavailable location information is explicitly identified rather than invented. Records and media are stored locally on the device, reviewed through the records interface, and organized into CSV and media packages or Excel and Word inspection reports. The application operates without mandatory account registration or media uploads, supports offline fieldwork after initial setup, and provides optional location sharing when connectivity and device support are available."
       },
       "liveUrl": "https://geocamera-chi.vercel.app/"
+    },
+    {
+      "id": "kamilayer",
+      "publicationStatus": "published",
+      "publicApproved": true,
+      "title": "KAMILAYER — GIS Project to KMZ/KML",
+      "specializationIds": [
+        "gis",
+        "automation",
+        "data"
+      ],
+      "countryCodes": [],
+      "sectorIds": [],
+      "executionStart": null,
+      "executionEnd": null,
+      "publishedAt": "2026-12-31",
+      "modifiedAt": null,
+      "digitizedAt": null,
+      "preview": "assets/kamilayer-comparison.png",
+      "sections": {
+        "objectives": "An independent GIS export tool developed by Mohamed Omar Saleh, designed to convert a QGIS project or ArcGIS Pro map into one KMZ/KML package with spatial data, layer structure, supported symbology and media.",
+        "problem": "Conventional layer-by-layer KML export can simplify symbology, separate attachments and make conversion losses difficult to identify.",
+        "value": "Kamilayer streamlines project export, preserves supported records and attributes, and produces an HTML validation report. Version 1.1.2 adds serialized geometry and packed-file integrity checks, plus explicit consent for attachments outside the project folder. The QGIS installable package and ArcGIS Pro Beta package are available from the official public repository under GPL-2.0-or-later. Core audit tests passed; native GIS host testing was not executed in the publication audit.",
+        "userGuide": "Open the GitHub repository, read the bilingual Quick Start, and select the correct installer for QGIS 3.34+ / QGIS 4 or ArcGIS Pro 3.x (Beta). Export a test project, review the verification report and check the output in a compatible KML viewer before use.",
+        "architecture": "A shared modular Python conversion core handles KML/KMZ writing, geometry, symbology adaptation, media and verification. Separate PyQGIS and ArcPy/CIM adapters read the respective GIS host environments; the optional GeoPackage retains original vector coordinates and field types."
+      },
+      "repositoryUrl": "https://github.com/SeniorGIS-MohamedOmar/kamilayer"
     },
     {
       "id": "orbisynt",
