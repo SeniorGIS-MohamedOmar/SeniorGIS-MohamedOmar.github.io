@@ -1,0 +1,2 @@
+df6ca340c91a03058c7d8f961b55f8f50c994cbbfa9d3ebc46763bc5fe42457e  kamilayer-qgis-1.1.2.zip
+56d1105df930c46d63fc1a843e724fe6642d9faefbd95745d58fefbcfa61b466  kamilayer-arcgis-pro-1.1.2-beta.zip
