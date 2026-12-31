@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "release": {
-    "version": "2.1.3",
+    "version": "2.1.4",
     "publishedAt": "2026-12-31"
   },
   "profile": {
@@ -490,11 +490,21 @@
       "sections": {
         "objectives": "An independent GIS export tool developed by Mohamed Omar Saleh, designed to convert a QGIS project or ArcGIS Pro map into one KMZ/KML package with spatial data, layer structure, supported symbology and media.",
         "problem": "Conventional layer-by-layer KML export can simplify symbology, separate attachments and make conversion losses difficult to identify.",
-        "value": "Kamilayer streamlines project export, preserves supported records and attributes, and produces an HTML validation report. Version 1.1.2 adds serialized geometry and packed-file integrity checks, plus explicit consent for attachments outside the project folder. The QGIS and ArcGIS Pro Beta installation packages are available for direct public download. The development repository remains private; the distributed packages contain Python source and retain their GPL-2.0-or-later license. Core audit tests passed; native GIS host testing was not executed in the publication audit.",
-        "userGuide": "Use Download & guide to obtain the appropriate package directly: QGIS 3.34+ / QGIS 4 or ArcGIS Pro 3.x (Beta). Follow the bilingual installation instructions, export a test project, review the verification report and check the output in a compatible KML viewer before use.",
+        "value": "Kamilayer streamlines project export, preserves supported records and attributes, and produces an HTML validation report. Version 1.1.2 adds serialized geometry and packed-file integrity checks, plus explicit consent for attachments outside the project folder. The QGIS and ArcGIS Pro Beta installation packages are available for direct public download. Core audit tests passed; native GIS host testing was not executed in the publication audit.",
+        "userGuide": "Download the package for your GIS platform directly. The optional bilingual installation guide explains how to install, export, and review the verification report before sharing.",
         "architecture": "A shared modular Python conversion core handles KML/KMZ writing, geometry, symbology adaptation, media and verification. Separate PyQGIS and ArcPy/CIM adapters read the respective GIS host environments; the optional GeoPackage retains original vector coordinates and field types."
       },
-      "guidePath": "kamilayer-guide.html"
+      "guidePath": "kamilayer-guide.html",
+      "downloads": [
+        {
+          "platform": "qgis",
+          "path": "downloads/kamilayer/v1.1.2/kamilayer-qgis-1.1.2.zip"
+        },
+        {
+          "platform": "arcgisProBeta",
+          "path": "downloads/kamilayer/v1.1.2/kamilayer-arcgis-pro-1.1.2-beta.zip"
+        }
+      ]
     },
     {
       "id": "orbisynt",

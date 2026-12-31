@@ -12,7 +12,7 @@ A progressive web application for georeferenced field photography, video and ins
 ### KAMILAYER — GIS Project to KMZ/KML
 An independently developed GIS export tool with a modular Python core, support for QGIS and ArcGIS Pro (Beta), symbology and media handling, and verification of exported content.
 
-[KAMILAYER downloads and Quick Start](https://seniorgis-mohamedomar.github.io/kamilayer-guide.html) — direct public installation packages are available under GPL-2.0-or-later; the development repository remains private. Only approved software installation packages are added to public downloads, alongside the CV.
+[Download QGIS](https://seniorgis-mohamedomar.github.io/downloads/kamilayer/v1.1.2/kamilayer-qgis-1.1.2.zip) · [Download ArcGIS Pro (Beta)](https://seniorgis-mohamedomar.github.io/downloads/kamilayer/v1.1.2/kamilayer-arcgis-pro-1.1.2-beta.zip) · [Optional installation guide](https://seniorgis-mohamedomar.github.io/kamilayer-guide.html). The installation packages retain GPL-2.0-or-later; the development repository remains private.
 
 ## Professional focus
 - GIS and spatial data management
