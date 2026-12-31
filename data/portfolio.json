@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "release": {
-    "version": "2.1.1",
+    "version": "2.1.2",
     "publishedAt": "2026-12-31"
   },
   "profile": {
@@ -484,17 +484,18 @@
       "executionStart": null,
       "executionEnd": null,
       "publishedAt": "2026-12-31",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-31",
       "digitizedAt": null,
       "preview": "assets/kamilayer-comparison.png",
       "sections": {
         "objectives": "An independent GIS export tool developed by Mohamed Omar Saleh, designed to convert a QGIS project or ArcGIS Pro map into one KMZ/KML package with spatial data, layer structure, supported symbology and media.",
         "problem": "Conventional layer-by-layer KML export can simplify symbology, separate attachments and make conversion losses difficult to identify.",
-        "value": "Kamilayer streamlines project export, preserves supported records and attributes, and produces an HTML validation report. Version 1.1.2 adds serialized geometry and packed-file integrity checks, plus explicit consent for attachments outside the project folder. The QGIS installable package and ArcGIS Pro Beta package are available from the official public repository under GPL-2.0-or-later. Core audit tests passed; native GIS host testing was not executed in the publication audit.",
-        "userGuide": "Open the GitHub repository, read the bilingual Quick Start, and select the correct installer for QGIS 3.34+ / QGIS 4 or ArcGIS Pro 3.x (Beta). Export a test project, review the verification report and check the output in a compatible KML viewer before use.",
+        "value": "Kamilayer streamlines project export, preserves supported records and attributes, and produces an HTML validation report. Version 1.1.2 adds serialized geometry and packed-file integrity checks, plus explicit consent for attachments outside the project folder. Access to the QGIS and ArcGIS Pro Beta packages is available on request from the developer. The source repository is private; the existing release license remains GPL-2.0-or-later. Core audit tests passed; native GIS host testing was not executed in the publication audit.",
+        "userGuide": "Read the bilingual Quick Start and use Request access to contact the developer for the appropriate package: QGIS 3.34+ / QGIS 4 or ArcGIS Pro 3.x (Beta). Follow the installation instructions, export a test project, review the verification report and check the output in a compatible KML viewer before use.",
         "architecture": "A shared modular Python conversion core handles KML/KMZ writing, geometry, symbology adaptation, media and verification. Separate PyQGIS and ArcPy/CIM adapters read the respective GIS host environments; the optional GeoPackage retains original vector coordinates and field types."
       },
-      "repositoryUrl": "https://github.com/SeniorGIS-MohamedOmar/kamilayer"
+      "guidePath": "kamilayer-guide.html",
+      "requestAccess": true
     },
     {
       "id": "orbisynt",
